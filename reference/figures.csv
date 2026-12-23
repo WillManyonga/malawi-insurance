@@ -1,0 +1,1200 @@
+report,year,quarter,segment,company_id,printed_name,product,line,measure,value,file,page,table
+2011,2008,4,non_life,_market,,Fire,nl_property,gross_premium,891800000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Motor,nl_motor,gross_premium,3706300000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Personal accident,nl_accident,gross_premium,311500000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,1318000000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Total,nl_total,gross_premium,6227560000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Fire,nl_property,ceded_premium,625100000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Motor,nl_motor,ceded_premium,279900000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Personal accident,nl_accident,ceded_premium,142600000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Miscellaneous,nl_other,ceded_premium,653500000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Total,nl_total,ceded_premium,1701000000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Fire,nl_property,net_premium,266700000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Motor,nl_motor,net_premium,3426500000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Personal accident,nl_accident,net_premium,168800000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Miscellaneous,nl_other,net_premium,664500000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Total,nl_total,net_premium,4526400000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Fire,nl_property,net_earned_premium,269600000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Motor,nl_motor,net_earned_premium,3142500000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Personal accident,nl_accident,net_earned_premium,156700000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,625000000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Total,nl_total,net_earned_premium,4193800000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Fire,nl_property,claims,79700000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Motor,nl_motor,claims,1413700000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Personal accident,nl_accident,claims,49100000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Miscellaneous,nl_other,claims,161800000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2011,2008,4,non_life,_market,,Total,nl_total,claims,1704200000.0,data/raw/annual_report_2011.pdf,18,Appendix table by class
+2012,2009,4,non_life,_market,,Fire,nl_property,gross_premium,1257800000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2009,4,non_life,_market,,Motor,nl_motor,gross_premium,4520700000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2009,4,non_life,_market,,Personal accident,nl_accident,gross_premium,378300000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2009,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,1615000000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2009,4,non_life,_market,,Total,nl_total,gross_premium,7771800000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2010,4,non_life,_market,,Fire,nl_property,gross_premium,1345800000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2010,4,non_life,_market,,Motor,nl_motor,gross_premium,5242500000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2010,4,non_life,_market,,Personal accident,nl_accident,gross_premium,469600000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2010,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,1719700000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2010,4,non_life,_market,,Total,nl_total,gross_premium,8777600000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2011,4,non_life,_market,,Fire,nl_property,gross_premium,1537500000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2011,4,non_life,_market,,Motor,nl_motor,gross_premium,5811500000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2011,4,non_life,_market,,Personal accident,nl_accident,gross_premium,1233000000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2011,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,1151400000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2011,4,non_life,_market,,Total,nl_total,gross_premium,9733400000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2009,4,non_life,_market,,Fire,nl_property,ceded_premium,867600000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2009,4,non_life,_market,,Motor,nl_motor,ceded_premium,406600000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2009,4,non_life,_market,,Personal accident,nl_accident,ceded_premium,159800000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2009,4,non_life,_market,,Miscellaneous,nl_other,ceded_premium,794300000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2009,4,non_life,_market,,Total,nl_total,ceded_premium,2228300000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2010,4,non_life,_market,,Fire,nl_property,ceded_premium,981100000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2010,4,non_life,_market,,Motor,nl_motor,ceded_premium,521600000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2010,4,non_life,_market,,Personal accident,nl_accident,ceded_premium,117400000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2010,4,non_life,_market,,Miscellaneous,nl_other,ceded_premium,737900000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2010,4,non_life,_market,,Total,nl_total,ceded_premium,2357900000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2011,4,non_life,_market,,Fire,nl_property,ceded_premium,989300000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2011,4,non_life,_market,,Motor,nl_motor,ceded_premium,574100000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2011,4,non_life,_market,,Personal accident,nl_accident,ceded_premium,343900000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2011,4,non_life,_market,,Miscellaneous,nl_other,ceded_premium,614200000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2011,4,non_life,_market,,Total,nl_total,ceded_premium,2521500000.0,data/raw/annual_report_2012.pdf,31,Appendix table by class
+2012,2009,4,non_life,_market,,Fire,nl_property,net_premium,390200000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2009,4,non_life,_market,,Motor,nl_motor,net_premium,4114100000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2009,4,non_life,_market,,Personal accident,nl_accident,net_premium,218500000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2009,4,non_life,_market,,Miscellaneous,nl_other,net_premium,820700000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2009,4,non_life,_market,,Total,nl_total,net_premium,5543500000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2010,4,non_life,_market,,Fire,nl_property,net_premium,357700000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2010,4,non_life,_market,,Motor,nl_motor,net_premium,4713600000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2010,4,non_life,_market,,Personal accident,nl_accident,net_premium,342000000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2010,4,non_life,_market,,Miscellaneous,nl_other,net_premium,1006400000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2010,4,non_life,_market,,Total,nl_total,net_premium,6419700000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2011,4,non_life,_market,,Fire,nl_property,net_premium,624600000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2011,4,non_life,_market,,Motor,nl_motor,net_premium,5386200000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2011,4,non_life,_market,,Personal accident,nl_accident,net_premium,678000000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2011,4,non_life,_market,,Miscellaneous,nl_other,net_premium,523000000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2011,4,non_life,_market,,Total,nl_total,net_premium,7211900000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2009,4,non_life,_market,,Fire,nl_property,net_earned_premium,409200000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2009,4,non_life,_market,,Motor,nl_motor,net_earned_premium,3971300000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2009,4,non_life,_market,,Personal accident,nl_accident,net_earned_premium,214600000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2009,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,813100000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2009,4,non_life,_market,,Total,nl_total,net_earned_premium,5408200000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2010,4,non_life,_market,,Fire,nl_property,net_earned_premium,415000000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2010,4,non_life,_market,,Motor,nl_motor,net_earned_premium,4533700000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2010,4,non_life,_market,,Personal accident,nl_accident,net_earned_premium,285000000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2010,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,1019600000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2010,4,non_life,_market,,Total,nl_total,net_earned_premium,6253300000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2011,4,non_life,_market,,Fire,nl_property,net_earned_premium,555400000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2011,4,non_life,_market,,Motor,nl_motor,net_earned_premium,4990900000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2011,4,non_life,_market,,Personal accident,nl_accident,net_earned_premium,967700000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2011,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,536500000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2011,4,non_life,_market,,Total,nl_total,net_earned_premium,7050500000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2009,4,non_life,_market,,Fire,nl_property,gross_claims,348200000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2009,4,non_life,_market,,Motor,nl_motor,gross_claims,2779600000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2009,4,non_life,_market,,Personal accident,nl_accident,gross_claims,140300000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2009,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,490500000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2009,4,non_life,_market,,Total,nl_total,gross_claims,3758600000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2010,4,non_life,_market,,Fire,nl_property,gross_claims,456400000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2010,4,non_life,_market,,Motor,nl_motor,gross_claims,3171100000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2010,4,non_life,_market,,Personal accident,nl_accident,gross_claims,137900000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2010,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,137900000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2010,4,non_life,_market,,Total,nl_total,gross_claims,3903300000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2011,4,non_life,_market,,Fire,nl_property,gross_claims,304400000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2011,4,non_life,_market,,Motor,nl_motor,gross_claims,4323300000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2011,4,non_life,_market,,Personal accident,nl_accident,gross_claims,416500000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2011,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,297000000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2011,4,non_life,_market,,Total,nl_total,gross_claims,5341200000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2009,4,non_life,_market,,Fire,nl_property,claims,145100000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2009,4,non_life,_market,,Motor,nl_motor,claims,2368000000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2009,4,non_life,_market,,Personal accident,nl_accident,claims,94000000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2009,4,non_life,_market,,Miscellaneous,nl_other,claims,336000000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2009,4,non_life,_market,,Total,nl_total,claims,2943100000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2010,4,non_life,_market,,Fire,nl_property,claims,167700000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2010,4,non_life,_market,,Motor,nl_motor,claims,2620800000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2010,4,non_life,_market,,Personal accident,nl_accident,claims,94300000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2010,4,non_life,_market,,Miscellaneous,nl_other,claims,358700000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2010,4,non_life,_market,,Total,nl_total,claims,3241400000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2011,4,non_life,_market,,Fire,nl_property,claims,152800000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2011,4,non_life,_market,,Motor,nl_motor,claims,3767400000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2011,4,non_life,_market,,Personal accident,nl_accident,claims,348700000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2011,4,non_life,_market,,Miscellaneous,nl_other,claims,235000000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2011,4,non_life,_market,,Total,nl_total,claims,4503900000.0,data/raw/annual_report_2012.pdf,32,Appendix table by class
+2012,2009,4,non_life,_market,,Fire,nl_property,underwriting_result,311900000.0,data/raw/annual_report_2012.pdf,33,Appendix table by class
+2012,2009,4,non_life,_market,,Motor,nl_motor,underwriting_result,1156900000.0,data/raw/annual_report_2012.pdf,33,Appendix table by class
+2012,2009,4,non_life,_market,,Personal accident,nl_accident,underwriting_result,139700000.0,data/raw/annual_report_2012.pdf,33,Appendix table by class
+2012,2009,4,non_life,_market,,Miscellaneous,nl_other,underwriting_result,453400000.0,data/raw/annual_report_2012.pdf,33,Appendix table by class
+2012,2009,4,non_life,_market,,Total,nl_total,underwriting_result,2061900000.0,data/raw/annual_report_2012.pdf,33,Appendix table by class
+2012,2010,4,non_life,_market,,Fire,nl_property,underwriting_result,302000000.0,data/raw/annual_report_2012.pdf,33,Appendix table by class
+2012,2010,4,non_life,_market,,Motor,nl_motor,underwriting_result,1528300000.0,data/raw/annual_report_2012.pdf,33,Appendix table by class
+2012,2010,4,non_life,_market,,Personal accident,nl_accident,underwriting_result,168400000.0,data/raw/annual_report_2012.pdf,33,Appendix table by class
+2012,2010,4,non_life,_market,,Miscellaneous,nl_other,underwriting_result,584300000.0,data/raw/annual_report_2012.pdf,33,Appendix table by class
+2012,2010,4,non_life,_market,,Total,nl_total,underwriting_result,2583100000.0,data/raw/annual_report_2012.pdf,33,Appendix table by class
+2012,2011,4,non_life,_market,,Fire,nl_property,underwriting_result,399800000.0,data/raw/annual_report_2012.pdf,33,Appendix table by class
+2012,2011,4,non_life,_market,,Motor,nl_motor,underwriting_result,826000000.0,data/raw/annual_report_2012.pdf,33,Appendix table by class
+2012,2011,4,non_life,_market,,Personal accident,nl_accident,underwriting_result,551200000.0,data/raw/annual_report_2012.pdf,33,Appendix table by class
+2012,2011,4,non_life,_market,,Miscellaneous,nl_other,underwriting_result,266200000.0,data/raw/annual_report_2012.pdf,33,Appendix table by class
+2012,2011,4,non_life,_market,,Total,nl_total,underwriting_result,2043200000.0,data/raw/annual_report_2012.pdf,33,Appendix table by class
+2016,2012,4,non_life,_market,,Fire,nl_property,gross_premium,1999200000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2012,4,non_life,_market,,Motor,nl_motor,gross_premium,7380600000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2012,4,non_life,_market,,Personal accident,nl_accident,gross_premium,1178700000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2012,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,2324500000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2012,4,non_life,_market,,Total,nl_total,gross_premium,12883000000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2013,4,non_life,_market,,Fire,nl_property,gross_premium,2251700000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2013,4,non_life,_market,,Motor,nl_motor,gross_premium,12347900000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2013,4,non_life,_market,,Personal accident,nl_accident,gross_premium,1780400000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2013,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,3800700000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2013,4,non_life,_market,,Total,nl_total,gross_premium,20180700000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2014,4,non_life,_market,,Fire,nl_property,gross_premium,3125800000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2014,4,non_life,_market,,Motor,nl_motor,gross_premium,16625100000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2014,4,non_life,_market,,Personal accident,nl_accident,gross_premium,2314400000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2014,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,4383800000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2014,4,non_life,_market,,Total,nl_total,gross_premium,26449100000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2015,4,non_life,_market,,Fire,nl_property,gross_premium,3946600000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2015,4,non_life,_market,,Motor,nl_motor,gross_premium,18980200000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2015,4,non_life,_market,,Personal accident,nl_accident,gross_premium,2488300000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2015,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,4776900000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2015,4,non_life,_market,,Total,nl_total,gross_premium,30192000000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2012,4,non_life,_market,,Fire,nl_property,ceded_premium,1415500000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2012,4,non_life,_market,,Motor,nl_motor,ceded_premium,851800000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2012,4,non_life,_market,,Personal accident,nl_accident,ceded_premium,449400000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2012,4,non_life,_market,,Miscellaneous,nl_other,ceded_premium,1436000000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2012,4,non_life,_market,,Total,nl_total,ceded_premium,4152600000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2013,4,non_life,_market,,Fire,nl_property,ceded_premium,1828200000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2013,4,non_life,_market,,Motor,nl_motor,ceded_premium,1106000000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2013,4,non_life,_market,,Personal accident,nl_accident,ceded_premium,601900000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2013,4,non_life,_market,,Miscellaneous,nl_other,ceded_premium,1918000000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2013,4,non_life,_market,,Total,nl_total,ceded_premium,5454100000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2014,4,non_life,_market,,Fire,nl_property,ceded_premium,2296100000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2014,4,non_life,_market,,Motor,nl_motor,ceded_premium,1664800000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2014,4,non_life,_market,,Personal accident,nl_accident,ceded_premium,697800000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2014,4,non_life,_market,,Miscellaneous,nl_other,ceded_premium,1727800000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2014,4,non_life,_market,,Total,nl_total,ceded_premium,6386500000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2015,4,non_life,_market,,Fire,nl_property,ceded_premium,2777800000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2015,4,non_life,_market,,Motor,nl_motor,ceded_premium,1280700000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2015,4,non_life,_market,,Personal accident,nl_accident,ceded_premium,762100000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2015,4,non_life,_market,,Miscellaneous,nl_other,ceded_premium,1706300000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2015,4,non_life,_market,,Total,nl_total,ceded_premium,6526800000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2012,4,non_life,_market,,Fire,nl_property,net_premium,583700000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2012,4,non_life,_market,,Motor,nl_motor,net_premium,6528800000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2012,4,non_life,_market,,Personal accident,nl_accident,net_premium,729300000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2012,4,non_life,_market,,Miscellaneous,nl_other,net_premium,888600000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2012,4,non_life,_market,,Total,nl_total,net_premium,8730400000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2013,4,non_life,_market,,Fire,nl_property,net_premium,423500000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2013,4,non_life,_market,,Motor,nl_motor,net_premium,11241800000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2013,4,non_life,_market,,Personal accident,nl_accident,net_premium,1178600000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2013,4,non_life,_market,,Miscellaneous,nl_other,net_premium,1882700000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2013,4,non_life,_market,,Total,nl_total,net_premium,14726600000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2014,4,non_life,_market,,Fire,nl_property,net_premium,829700000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2014,4,non_life,_market,,Motor,nl_motor,net_premium,14960300000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2014,4,non_life,_market,,Personal accident,nl_accident,net_premium,1616600000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2014,4,non_life,_market,,Miscellaneous,nl_other,net_premium,2656000000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2014,4,non_life,_market,,Total,nl_total,net_premium,20062700000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2015,4,non_life,_market,,Fire,nl_property,net_premium,1168800000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2015,4,non_life,_market,,Motor,nl_motor,net_premium,17699500000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2015,4,non_life,_market,,Personal accident,nl_accident,net_premium,1726200000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2015,4,non_life,_market,,Miscellaneous,nl_other,net_premium,3070600000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2015,4,non_life,_market,,Total,nl_total,net_premium,23665100000.0,data/raw/annual_report_2016.pdf,90,Appendix table by class
+2016,2012,4,non_life,_market,,Fire,nl_property,net_earned_premium,442800000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2012,4,non_life,_market,,Motor,nl_motor,net_earned_premium,6107100000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2012,4,non_life,_market,,Personal accident,nl_accident,net_earned_premium,713500000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2012,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,845000000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2012,4,non_life,_market,,Total,nl_total,net_earned_premium,8108300000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2013,4,non_life,_market,,Fire,nl_property,net_earned_premium,380800000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2013,4,non_life,_market,,Motor,nl_motor,net_earned_premium,9715800000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2013,4,non_life,_market,,Personal accident,nl_accident,net_earned_premium,1044200000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2013,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,1795200000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2013,4,non_life,_market,,Total,nl_total,net_earned_premium,12936100000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2014,4,non_life,_market,,Fire,nl_property,net_earned_premium,565200000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2014,4,non_life,_market,,Motor,nl_motor,net_earned_premium,14340900000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2014,4,non_life,_market,,Personal accident,nl_accident,net_earned_premium,1479800000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2014,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,2518100000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2014,4,non_life,_market,,Total,nl_total,net_earned_premium,18904000000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2015,4,non_life,_market,,Fire,nl_property,net_earned_premium,849000000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2015,4,non_life,_market,,Motor,nl_motor,net_earned_premium,17255300000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2015,4,non_life,_market,,Personal accident,nl_accident,net_earned_premium,1574900000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2015,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,3106300000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2015,4,non_life,_market,,Total,nl_total,net_earned_premium,22785500000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2012,4,non_life,_market,,Fire,nl_property,gross_claims,1060400000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2012,4,non_life,_market,,Motor,nl_motor,gross_claims,4842300000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2012,4,non_life,_market,,Personal accident,nl_accident,gross_claims,456300000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2012,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,454200000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2012,4,non_life,_market,,Total,nl_total,gross_claims,6813200000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2013,4,non_life,_market,,Fire,nl_property,gross_claims,1230700000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2013,4,non_life,_market,,Motor,nl_motor,gross_claims,7728900000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2013,4,non_life,_market,,Personal accident,nl_accident,gross_claims,868600000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2013,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,677600000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2013,4,non_life,_market,,Total,nl_total,gross_claims,10508800000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2014,4,non_life,_market,,Fire,nl_property,gross_claims,1382900000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2014,4,non_life,_market,,Motor,nl_motor,gross_claims,10572800000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2014,4,non_life,_market,,Personal accident,nl_accident,gross_claims,1269500000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2014,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,937100000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2014,4,non_life,_market,,Total,nl_total,gross_claims,14162400000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2015,4,non_life,_market,,Fire,nl_property,gross_claims,1724300000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2015,4,non_life,_market,,Motor,nl_motor,gross_claims,13087300000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2015,4,non_life,_market,,Personal accident,nl_accident,gross_claims,1738100000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2015,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,1676200000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2015,4,non_life,_market,,Total,nl_total,gross_claims,18225800000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2012,4,non_life,_market,,Fire,nl_property,claims,124700000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2012,4,non_life,_market,,Motor,nl_motor,claims,4218500000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2012,4,non_life,_market,,Personal accident,nl_accident,claims,366800000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2012,4,non_life,_market,,Miscellaneous,nl_other,claims,337700000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2012,4,non_life,_market,,Total,nl_total,claims,5047600000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2013,4,non_life,_market,,Fire,nl_property,claims,350300000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2013,4,non_life,_market,,Motor,nl_motor,claims,6619500000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2013,4,non_life,_market,,Personal accident,nl_accident,claims,624900000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2013,4,non_life,_market,,Miscellaneous,nl_other,claims,473100000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2013,4,non_life,_market,,Total,nl_total,claims,8067800000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2014,4,non_life,_market,,Fire,nl_property,claims,598200000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2014,4,non_life,_market,,Motor,nl_motor,claims,9100100000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2014,4,non_life,_market,,Personal accident,nl_accident,claims,979500000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2014,4,non_life,_market,,Miscellaneous,nl_other,claims,627900000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2014,4,non_life,_market,,Total,nl_total,claims,11305700000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2015,4,non_life,_market,,Fire,nl_property,claims,445800000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2015,4,non_life,_market,,Motor,nl_motor,claims,11330600000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2015,4,non_life,_market,,Personal accident,nl_accident,claims,895500000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2015,4,non_life,_market,,Miscellaneous,nl_other,claims,1100700000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2015,4,non_life,_market,,Total,nl_total,claims,13772600000.0,data/raw/annual_report_2016.pdf,91,Appendix table by class
+2016,2012,4,non_life,_market,,Fire,nl_property,underwriting_result,356200000.0,data/raw/annual_report_2016.pdf,93,Appendix table by class
+2016,2012,4,non_life,_market,,Motor,nl_motor,underwriting_result,1443300000.0,data/raw/annual_report_2016.pdf,93,Appendix table by class
+2016,2012,4,non_life,_market,,Personal accident,nl_accident,underwriting_result,287800000.0,data/raw/annual_report_2016.pdf,93,Appendix table by class
+2016,2012,4,non_life,_market,,Miscellaneous,nl_other,underwriting_result,579600000.0,data/raw/annual_report_2016.pdf,93,Appendix table by class
+2016,2012,4,non_life,_market,,Total,nl_total,underwriting_result,2666800000.0,data/raw/annual_report_2016.pdf,93,Appendix table by class
+2016,2013,4,non_life,_market,,Fire,nl_property,underwriting_result,63300000.0,data/raw/annual_report_2016.pdf,93,Appendix table by class
+2016,2013,4,non_life,_market,,Motor,nl_motor,underwriting_result,2378600000.0,data/raw/annual_report_2016.pdf,93,Appendix table by class
+2016,2013,4,non_life,_market,,Personal accident,nl_accident,underwriting_result,348500000.0,data/raw/annual_report_2016.pdf,93,Appendix table by class
+2016,2013,4,non_life,_market,,Miscellaneous,nl_other,underwriting_result,1433200000.0,data/raw/annual_report_2016.pdf,93,Appendix table by class
+2016,2013,4,non_life,_market,,Total,nl_total,underwriting_result,4223500000.0,data/raw/annual_report_2016.pdf,93,Appendix table by class
+2016,2014,4,non_life,_market,,Fire,nl_property,underwriting_result,-31400000.0,data/raw/annual_report_2016.pdf,93,Appendix table by class
+2016,2014,4,non_life,_market,,Motor,nl_motor,underwriting_result,4241700000.0,data/raw/annual_report_2016.pdf,93,Appendix table by class
+2016,2014,4,non_life,_market,,Personal accident,nl_accident,underwriting_result,363000000.0,data/raw/annual_report_2016.pdf,93,Appendix table by class
+2016,2014,4,non_life,_market,,Miscellaneous,nl_other,underwriting_result,1960600000.0,data/raw/annual_report_2016.pdf,93,Appendix table by class
+2016,2014,4,non_life,_market,,Total,nl_total,underwriting_result,6533900000.0,data/raw/annual_report_2016.pdf,93,Appendix table by class
+2016,2015,4,non_life,_market,,Fire,nl_property,underwriting_result,397600000.0,data/raw/annual_report_2016.pdf,93,Appendix table by class
+2016,2015,4,non_life,_market,,Motor,nl_motor,underwriting_result,4732800000.0,data/raw/annual_report_2016.pdf,93,Appendix table by class
+2016,2015,4,non_life,_market,,Personal accident,nl_accident,underwriting_result,540300000.0,data/raw/annual_report_2016.pdf,93,Appendix table by class
+2016,2015,4,non_life,_market,,Miscellaneous,nl_other,underwriting_result,2008900000.0,data/raw/annual_report_2016.pdf,93,Appendix table by class
+2016,2015,4,non_life,_market,,Total,nl_total,underwriting_result,7679700000.0,data/raw/annual_report_2016.pdf,93,Appendix table by class
+2020,2016,4,non_life,_market,,Fire,nl_property,gross_premium,6158200000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2016,4,non_life,_market,,Motor,nl_motor,gross_premium,21531300000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2016,4,non_life,_market,,Personal accident,nl_accident,gross_premium,4010600000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2016,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,3835100000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2016,4,non_life,_market,,Total,nl_total,gross_premium,35535200000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2017,4,non_life,_market,,Fire,nl_property,gross_premium,7264900000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2017,4,non_life,_market,,Motor,nl_motor,gross_premium,24686500000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2017,4,non_life,_market,,Personal accident,nl_accident,gross_premium,3952400000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2017,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,5776300000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2017,4,non_life,_market,,Total,nl_total,gross_premium,41680200000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2018,4,non_life,_market,,Fire,nl_property,gross_premium,8290500000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2018,4,non_life,_market,,Motor,nl_motor,gross_premium,28133200000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2018,4,non_life,_market,,Personal accident,nl_accident,gross_premium,4635700000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2018,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,7642500000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2018,4,non_life,_market,,Total,nl_total,gross_premium,48701900000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2019,4,non_life,_market,,Fire,nl_property,gross_premium,9345900000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2019,4,non_life,_market,,Motor,nl_motor,gross_premium,31108500000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2019,4,non_life,_market,,Personal accident,nl_accident,gross_premium,3852300000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2019,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,10403200000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2019,4,non_life,_market,,Total,nl_total,gross_premium,54709900000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2020,4,non_life,_market,,Fire,nl_property,gross_premium,11173800000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2020,4,non_life,_market,,Motor,nl_motor,gross_premium,32772500000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2020,4,non_life,_market,,Personal accident,nl_accident,gross_premium,5159900000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2020,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,10654300000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2020,4,non_life,_market,,Total,nl_total,gross_premium,59760500000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2016,4,non_life,_market,,Fire,nl_property,ceded_premium,4029400000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2016,4,non_life,_market,,Motor,nl_motor,ceded_premium,1477200000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2016,4,non_life,_market,,Personal accident,nl_accident,ceded_premium,1262000000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2016,4,non_life,_market,,Miscellaneous,nl_other,ceded_premium,2129400000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2016,4,non_life,_market,,Total,nl_total,ceded_premium,8898000000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2017,4,non_life,_market,,Fire,nl_property,ceded_premium,4987300000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2017,4,non_life,_market,,Motor,nl_motor,ceded_premium,804700000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2017,4,non_life,_market,,Personal accident,nl_accident,ceded_premium,1079900000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2017,4,non_life,_market,,Miscellaneous,nl_other,ceded_premium,3069700000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2017,4,non_life,_market,,Total,nl_total,ceded_premium,9941600000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2018,4,non_life,_market,,Fire,nl_property,ceded_premium,5976900000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2018,4,non_life,_market,,Motor,nl_motor,ceded_premium,1064600000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2018,4,non_life,_market,,Personal accident,nl_accident,ceded_premium,1402600000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2018,4,non_life,_market,,Miscellaneous,nl_other,ceded_premium,4236500000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2018,4,non_life,_market,,Total,nl_total,ceded_premium,12680600000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2019,4,non_life,_market,,Fire,nl_property,ceded_premium,7428600000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2019,4,non_life,_market,,Motor,nl_motor,ceded_premium,964000000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2019,4,non_life,_market,,Personal accident,nl_accident,ceded_premium,1627200000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2019,4,non_life,_market,,Miscellaneous,nl_other,ceded_premium,5403600000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2019,4,non_life,_market,,Total,nl_total,ceded_premium,15423500000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2020,4,non_life,_market,,Fire,nl_property,ceded_premium,8262600000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2020,4,non_life,_market,,Motor,nl_motor,ceded_premium,1293900000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2020,4,non_life,_market,,Personal accident,nl_accident,ceded_premium,1534600000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2020,4,non_life,_market,,Miscellaneous,nl_other,ceded_premium,6135900000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2020,4,non_life,_market,,Total,nl_total,ceded_premium,17227000000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2016,4,non_life,_market,,Fire,nl_property,net_premium,2128400000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2016,4,non_life,_market,,Motor,nl_motor,net_premium,20054100000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2016,4,non_life,_market,,Personal accident,nl_accident,net_premium,2748600000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2016,4,non_life,_market,,Miscellaneous,nl_other,net_premium,1705800000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2016,4,non_life,_market,,Total,nl_total,net_premium,26637200000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2017,4,non_life,_market,,Fire,nl_property,net_premium,2277700000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2017,4,non_life,_market,,Motor,nl_motor,net_premium,23881800000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2017,4,non_life,_market,,Personal accident,nl_accident,net_premium,2872500000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2017,4,non_life,_market,,Miscellaneous,nl_other,net_premium,2706700000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2017,4,non_life,_market,,Total,nl_total,net_premium,31738700000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2018,4,non_life,_market,,Fire,nl_property,net_premium,2283400000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2018,4,non_life,_market,,Motor,nl_motor,net_premium,26934800000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2018,4,non_life,_market,,Personal accident,nl_accident,net_premium,3245400000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2018,4,non_life,_market,,Miscellaneous,nl_other,net_premium,3367500000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2018,4,non_life,_market,,Total,nl_total,net_premium,35831200000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2019,4,non_life,_market,,Fire,nl_property,net_premium,2085000000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2019,4,non_life,_market,,Motor,nl_motor,net_premium,30180600000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2019,4,non_life,_market,,Personal accident,nl_accident,net_premium,2350000000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2019,4,non_life,_market,,Miscellaneous,nl_other,net_premium,5045400000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2019,4,non_life,_market,,Total,nl_total,net_premium,39660900000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2020,4,non_life,_market,,Fire,nl_property,net_premium,3078700000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2020,4,non_life,_market,,Motor,nl_motor,net_premium,31602600000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2020,4,non_life,_market,,Personal accident,nl_accident,net_premium,3668700000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2020,4,non_life,_market,,Miscellaneous,nl_other,net_premium,4555600000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2020,4,non_life,_market,,Total,nl_total,net_premium,42905600000.0,data/raw/annual_report_2020.pdf,36,Appendix table by class
+2020,2016,4,non_life,_market,,Fire,nl_property,net_earned_premium,2287200000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2016,4,non_life,_market,,Motor,nl_motor,net_earned_premium,18837500000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2016,4,non_life,_market,,Personal accident,nl_accident,net_earned_premium,2585100000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2016,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,1686800000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2016,4,non_life,_market,,Total,nl_total,net_earned_premium,25396600000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2017,4,non_life,_market,,Fire,nl_property,net_earned_premium,2069000000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2017,4,non_life,_market,,Motor,nl_motor,net_earned_premium,22591900000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2017,4,non_life,_market,,Personal accident,nl_accident,net_earned_premium,2710600000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2017,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,2546200000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2017,4,non_life,_market,,Total,nl_total,net_earned_premium,29917700000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2018,4,non_life,_market,,Fire,nl_property,net_earned_premium,2393200000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2018,4,non_life,_market,,Motor,nl_motor,net_earned_premium,26021500000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2018,4,non_life,_market,,Personal accident,nl_accident,net_earned_premium,3079500000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2018,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,3315800000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2018,4,non_life,_market,,Total,nl_total,net_earned_premium,34809900000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2019,4,non_life,_market,,Fire,nl_property,net_earned_premium,2035200000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2019,4,non_life,_market,,Motor,nl_motor,net_earned_premium,29867700000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2019,4,non_life,_market,,Personal accident,nl_accident,net_earned_premium,2341500000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2019,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,4998700000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2019,4,non_life,_market,,Total,nl_total,net_earned_premium,39243100000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2020,4,non_life,_market,,Fire,nl_property,net_earned_premium,3028900000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2020,4,non_life,_market,,Motor,nl_motor,net_earned_premium,30761900000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2020,4,non_life,_market,,Personal accident,nl_accident,net_earned_premium,3582900000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2020,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,3666100000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2020,4,non_life,_market,,Total,nl_total,net_earned_premium,41039800000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2016,4,non_life,_market,,Fire,nl_property,gross_claims,4200400000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2016,4,non_life,_market,,Motor,nl_motor,gross_claims,13880100000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2016,4,non_life,_market,,Personal accident,nl_accident,gross_claims,2029300000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2016,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,1550500000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2016,4,non_life,_market,,Total,nl_total,gross_claims,21660200000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2017,4,non_life,_market,,Fire,nl_property,gross_claims,2631000000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2017,4,non_life,_market,,Motor,nl_motor,gross_claims,14546300000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2017,4,non_life,_market,,Personal accident,nl_accident,gross_claims,1562600000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2017,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,1830400000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2017,4,non_life,_market,,Total,nl_total,gross_claims,20570200000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2018,4,non_life,_market,,Fire,nl_property,gross_claims,4424800000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2018,4,non_life,_market,,Motor,nl_motor,gross_claims,16088000000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2018,4,non_life,_market,,Personal accident,nl_accident,gross_claims,1589400000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2018,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,2453500000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2018,4,non_life,_market,,Total,nl_total,gross_claims,24555700000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2019,4,non_life,_market,,Fire,nl_property,gross_claims,5325500000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2019,4,non_life,_market,,Motor,nl_motor,gross_claims,19779100000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2019,4,non_life,_market,,Personal accident,nl_accident,gross_claims,1702100000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2019,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,4235900000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2019,4,non_life,_market,,Total,nl_total,gross_claims,31042600000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2020,4,non_life,_market,,Fire,nl_property,gross_claims,2220700000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2020,4,non_life,_market,,Motor,nl_motor,gross_claims,19733200000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2020,4,non_life,_market,,Personal accident,nl_accident,gross_claims,1767500000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2020,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,3550400000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2020,4,non_life,_market,,Total,nl_total,gross_claims,27271800000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2016,4,non_life,_market,,Fire,nl_property,claims,531900000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2016,4,non_life,_market,,Motor,nl_motor,claims,12310400000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2016,4,non_life,_market,,Personal accident,nl_accident,claims,1173600000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2016,4,non_life,_market,,Miscellaneous,nl_other,claims,910600000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2016,4,non_life,_market,,Total,nl_total,claims,14926600000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2017,4,non_life,_market,,Fire,nl_property,claims,790400000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2017,4,non_life,_market,,Motor,nl_motor,claims,13259300000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2017,4,non_life,_market,,Personal accident,nl_accident,claims,1106000000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2017,4,non_life,_market,,Miscellaneous,nl_other,claims,1225700000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2017,4,non_life,_market,,Total,nl_total,claims,16381400000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2018,4,non_life,_market,,Fire,nl_property,claims,2257500000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2018,4,non_life,_market,,Motor,nl_motor,claims,14757400000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2018,4,non_life,_market,,Personal accident,nl_accident,claims,1243000000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2018,4,non_life,_market,,Miscellaneous,nl_other,claims,1523300000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2018,4,non_life,_market,,Total,nl_total,claims,19781100000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2019,4,non_life,_market,,Fire,nl_property,claims,1030600000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2019,4,non_life,_market,,Motor,nl_motor,claims,18518100000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2019,4,non_life,_market,,Personal accident,nl_accident,claims,1429700000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2019,4,non_life,_market,,Miscellaneous,nl_other,claims,2245700000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2019,4,non_life,_market,,Total,nl_total,claims,23224100000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2020,4,non_life,_market,,Fire,nl_property,claims,1250600000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2020,4,non_life,_market,,Motor,nl_motor,claims,17629900000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2020,4,non_life,_market,,Personal accident,nl_accident,claims,1428400000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2020,4,non_life,_market,,Miscellaneous,nl_other,claims,2291000000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2020,4,non_life,_market,,Total,nl_total,claims,22599800000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2016,4,non_life,_market,,Fire,nl_property,underwriting_result,1792700000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2016,4,non_life,_market,,Motor,nl_motor,underwriting_result,5306000000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2016,4,non_life,_market,,Personal accident,nl_accident,underwriting_result,1263000000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2016,4,non_life,_market,,Miscellaneous,nl_other,underwriting_result,897900000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2016,4,non_life,_market,,Total,nl_total,underwriting_result,9259600000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2017,4,non_life,_market,,Fire,nl_property,underwriting_result,1252900000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2017,4,non_life,_market,,Motor,nl_motor,underwriting_result,7745200000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2017,4,non_life,_market,,Personal accident,nl_accident,underwriting_result,1336600000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2017,4,non_life,_market,,Miscellaneous,nl_other,underwriting_result,1580400000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2017,4,non_life,_market,,Total,nl_total,underwriting_result,11915200000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2018,4,non_life,_market,,Fire,nl_property,underwriting_result,224600000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2018,4,non_life,_market,,Motor,nl_motor,underwriting_result,9419500000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2018,4,non_life,_market,,Personal accident,nl_accident,underwriting_result,1601400000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2018,4,non_life,_market,,Miscellaneous,nl_other,underwriting_result,1723800000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2018,4,non_life,_market,,Total,nl_total,underwriting_result,12969400000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2019,4,non_life,_market,,Fire,nl_property,underwriting_result,1590700000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2019,4,non_life,_market,,Motor,nl_motor,underwriting_result,9190600000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2019,4,non_life,_market,,Personal accident,nl_accident,underwriting_result,631900000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2019,4,non_life,_market,,Miscellaneous,nl_other,underwriting_result,3055600000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2019,4,non_life,_market,,Total,nl_total,underwriting_result,14468800000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2020,4,non_life,_market,,Fire,nl_property,underwriting_result,1905200000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2020,4,non_life,_market,,Motor,nl_motor,underwriting_result,11237200000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2020,4,non_life,_market,,Personal accident,nl_accident,underwriting_result,1916500000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2020,4,non_life,_market,,Miscellaneous,nl_other,underwriting_result,1373400000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2020,2020,4,non_life,_market,,Total,nl_total,underwriting_result,16432200000.0,data/raw/annual_report_2020.pdf,37,Appendix table by class
+2023,2021,4,non_life,_market,,Fire,nl_property,gross_premium,12551700000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2021,4,non_life,_market,,Motor,nl_motor,gross_premium,34315100000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2021,4,non_life,_market,,Personal accident,nl_accident,gross_premium,6667400000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2021,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,11549200000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2021,4,non_life,_market,,Total,nl_total,gross_premium,65083400000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2022,4,non_life,_market,,Fire,nl_property,gross_premium,12869500000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2022,4,non_life,_market,,Motor,nl_motor,gross_premium,36983900000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2022,4,non_life,_market,,Personal accident,nl_accident,gross_premium,4913900000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2022,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,15893600000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2022,4,non_life,_market,,Total,nl_total,gross_premium,70660900000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2023,4,non_life,_market,,Fire,nl_property,gross_premium,15359500000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2023,4,non_life,_market,,Motor,nl_motor,gross_premium,43462400000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2023,4,non_life,_market,,Personal accident,nl_accident,gross_premium,6156200000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2023,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,18367300000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2023,4,non_life,_market,,Total,nl_total,gross_premium,83345400000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2021,4,non_life,_market,,Fire,nl_property,ceded_premium,10247700000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2021,4,non_life,_market,,Motor,nl_motor,ceded_premium,1249100000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2021,4,non_life,_market,,Personal accident,nl_accident,ceded_premium,2860300000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2021,4,non_life,_market,,Miscellaneous,nl_other,ceded_premium,6951300000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2021,4,non_life,_market,,Total,nl_total,ceded_premium,21308400000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2022,4,non_life,_market,,Fire,nl_property,ceded_premium,9462200000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2022,4,non_life,_market,,Motor,nl_motor,ceded_premium,884100000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2022,4,non_life,_market,,Personal accident,nl_accident,ceded_premium,2589100000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2022,4,non_life,_market,,Miscellaneous,nl_other,ceded_premium,8433100000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2022,4,non_life,_market,,Total,nl_total,ceded_premium,21368400000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2023,4,non_life,_market,,Fire,nl_property,ceded_premium,10539000000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2023,4,non_life,_market,,Motor,nl_motor,ceded_premium,1746500000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2023,4,non_life,_market,,Personal accident,nl_accident,ceded_premium,3906400000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2023,4,non_life,_market,,Miscellaneous,nl_other,ceded_premium,10202200000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2023,4,non_life,_market,,Total,nl_total,ceded_premium,26394100000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2021,4,non_life,_market,,Fire,nl_property,net_premium,2569200000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2021,4,non_life,_market,,Motor,nl_motor,net_premium,33138600000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2021,4,non_life,_market,,Personal accident,nl_accident,net_premium,3864800000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2021,4,non_life,_market,,Miscellaneous,nl_other,net_premium,4655200000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2021,4,non_life,_market,,Total,nl_total,net_premium,44227800000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2022,4,non_life,_market,,Fire,nl_property,net_premium,3557400000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2022,4,non_life,_market,,Motor,nl_motor,net_premium,36121600000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2022,4,non_life,_market,,Personal accident,nl_accident,net_premium,2364800000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2022,4,non_life,_market,,Miscellaneous,nl_other,net_premium,7632500000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2022,4,non_life,_market,,Total,nl_total,net_premium,49676200000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2023,4,non_life,_market,,Fire,nl_property,net_premium,4900300000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2023,4,non_life,_market,,Motor,nl_motor,net_premium,41887200000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2023,4,non_life,_market,,Personal accident,nl_accident,net_premium,2327100000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2023,4,non_life,_market,,Miscellaneous,nl_other,net_premium,8192900000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2023,4,non_life,_market,,Total,nl_total,net_premium,57307600000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2021,4,non_life,_market,,Fire,nl_property,net_earned_premium,2791000000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2021,4,non_life,_market,,Motor,nl_motor,net_earned_premium,32865100000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2021,4,non_life,_market,,Personal accident,nl_accident,net_earned_premium,3951800000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2021,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,4602300000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2021,4,non_life,_market,,Total,nl_total,net_earned_premium,44210200000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class (derived: sum of classes)
+2023,2022,4,non_life,_market,,Fire,nl_property,net_earned_premium,3474700000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2022,4,non_life,_market,,Motor,nl_motor,net_earned_premium,35460100000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2022,4,non_life,_market,,Personal accident,nl_accident,net_earned_premium,1972300000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2022,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,7164500000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2022,4,non_life,_market,,Total,nl_total,net_earned_premium,48071600000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class (derived: sum of classes)
+2023,2023,4,non_life,_market,,Fire,nl_property,net_earned_premium,4874900000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2023,4,non_life,_market,,Motor,nl_motor,net_earned_premium,39444500000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2023,4,non_life,_market,,Personal accident,nl_accident,net_earned_premium,1780900000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2023,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,8074300000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class
+2023,2023,4,non_life,_market,,Total,nl_total,net_earned_premium,54174600000.0,data/raw/annual_report_2023.pdf,34,Appendix table by class (derived: sum of classes)
+2023,2021,4,non_life,_market,,Fire,nl_property,claims,1563100000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2021,4,non_life,_market,,Motor,nl_motor,claims,19321800000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2021,4,non_life,_market,,Personal accident,nl_accident,claims,3504100000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2021,4,non_life,_market,,Miscellaneous,nl_other,claims,2420100000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2021,4,non_life,_market,,Total,nl_total,claims,26809200000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2022,4,non_life,_market,,Fire,nl_property,claims,726700000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2022,4,non_life,_market,,Motor,nl_motor,claims,21708600000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2022,4,non_life,_market,,Personal accident,nl_accident,claims,2204700000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2022,4,non_life,_market,,Miscellaneous,nl_other,claims,4195200000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2022,4,non_life,_market,,Total,nl_total,claims,28835200000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2023,4,non_life,_market,,Fire,nl_property,claims,2145100000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2023,4,non_life,_market,,Motor,nl_motor,claims,22606900000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2023,4,non_life,_market,,Personal accident,nl_accident,claims,3151700000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2023,4,non_life,_market,,Miscellaneous,nl_other,claims,3626700000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2023,4,non_life,_market,,Total,nl_total,claims,31530500000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2021,4,non_life,_market,,Fire,nl_property,underwriting_result,1435400000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2021,4,non_life,_market,,Motor,nl_motor,underwriting_result,11379300000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2021,4,non_life,_market,,Personal accident,nl_accident,underwriting_result,280000000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2021,4,non_life,_market,,Miscellaneous,nl_other,underwriting_result,2403500000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2021,4,non_life,_market,,Total,nl_total,underwriting_result,15498200000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2022,4,non_life,_market,,Fire,nl_property,underwriting_result,2914800000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2022,4,non_life,_market,,Motor,nl_motor,underwriting_result,11206100000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2022,4,non_life,_market,,Personal accident,nl_accident,underwriting_result,908800000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2022,4,non_life,_market,,Miscellaneous,nl_other,underwriting_result,2569300000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2022,4,non_life,_market,,Total,nl_total,underwriting_result,17590000000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2023,4,non_life,_market,,Fire,nl_property,underwriting_result,2271600000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2023,4,non_life,_market,,Motor,nl_motor,underwriting_result,13691500000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2023,4,non_life,_market,,Personal accident,nl_accident,underwriting_result,-302100000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2023,4,non_life,_market,,Miscellaneous,nl_other,underwriting_result,5058300000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2023,2023,4,non_life,_market,,Total,nl_total,underwriting_result,20719300000.0,data/raw/annual_report_2023.pdf,35,Appendix table by class
+2012,2009,4,non_life,_market,,management_expenses,nl_total,management_expenses,1746300000.0,data/raw/annual_report_2012.pdf,33,Operating results / assets and liabilities
+2012,2009,4,non_life,_market,,investment_income,nl_total,investment_income,343300000.0,data/raw/annual_report_2012.pdf,33,Operating results / assets and liabilities
+2012,2009,4,non_life,_market,,profit_before_tax,nl_total,profit_before_tax,658900000.0,data/raw/annual_report_2012.pdf,33,Operating results / assets and liabilities
+2012,2009,4,non_life,_market,,profit_after_tax,nl_total,profit_after_tax,471000000.0,data/raw/annual_report_2012.pdf,33,Operating results / assets and liabilities
+2012,2009,4,non_life,_market,,total_assets,nl_total,total_assets,9580200000.0,data/raw/annual_report_2012.pdf,33,Operating results / assets and liabilities
+2012,2009,4,non_life,_market,,Net commission,nl_property,commission,-47800000.0,data/raw/annual_report_2012.pdf,33,derived: earned premium - net claims - underwriting result
+2012,2009,4,non_life,_market,,Net commission,nl_motor,commission,446400000.0,data/raw/annual_report_2012.pdf,33,derived: earned premium - net claims - underwriting result
+2012,2009,4,non_life,_market,,Net commission,nl_accident,commission,-19100000.0,data/raw/annual_report_2012.pdf,33,derived: earned premium - net claims - underwriting result
+2012,2009,4,non_life,_market,,Net commission,nl_other,commission,23700000.0,data/raw/annual_report_2012.pdf,33,derived: earned premium - net claims - underwriting result
+2012,2009,4,non_life,_market,,Net commission,nl_total,commission,403200000.0,data/raw/annual_report_2012.pdf,33,derived: earned premium - net claims - underwriting result
+2012,2010,4,non_life,_market,,management_expenses,nl_total,management_expenses,1925800000.0,data/raw/annual_report_2012.pdf,33,Operating results / assets and liabilities
+2012,2010,4,non_life,_market,,investment_income,nl_total,investment_income,519800000.0,data/raw/annual_report_2012.pdf,33,Operating results / assets and liabilities
+2012,2010,4,non_life,_market,,profit_before_tax,nl_total,profit_before_tax,1177100000.0,data/raw/annual_report_2012.pdf,33,Operating results / assets and liabilities
+2012,2010,4,non_life,_market,,profit_after_tax,nl_total,profit_after_tax,901800000.0,data/raw/annual_report_2012.pdf,33,Operating results / assets and liabilities
+2012,2010,4,non_life,_market,,total_assets,nl_total,total_assets,11489300000.0,data/raw/annual_report_2012.pdf,33,Operating results / assets and liabilities
+2012,2010,4,non_life,_market,,Net commission,nl_property,commission,-54700000.0,data/raw/annual_report_2012.pdf,33,derived: earned premium - net claims - underwriting result
+2012,2010,4,non_life,_market,,Net commission,nl_motor,commission,384600000.0,data/raw/annual_report_2012.pdf,33,derived: earned premium - net claims - underwriting result
+2012,2010,4,non_life,_market,,Net commission,nl_accident,commission,22300000.0,data/raw/annual_report_2012.pdf,33,derived: earned premium - net claims - underwriting result
+2012,2010,4,non_life,_market,,Net commission,nl_other,commission,76600000.0,data/raw/annual_report_2012.pdf,33,derived: earned premium - net claims - underwriting result
+2012,2010,4,non_life,_market,,Net commission,nl_total,commission,428800000.0,data/raw/annual_report_2012.pdf,33,derived: earned premium - net claims - underwriting result
+2012,2011,4,non_life,_market,,management_expenses,nl_total,management_expenses,2422200000.0,data/raw/annual_report_2012.pdf,33,Operating results / assets and liabilities
+2012,2011,4,non_life,_market,,investment_income,nl_total,investment_income,621900000.0,data/raw/annual_report_2012.pdf,33,Operating results / assets and liabilities
+2012,2011,4,non_life,_market,,profit_before_tax,nl_total,profit_before_tax,208300000.0,data/raw/annual_report_2012.pdf,33,Operating results / assets and liabilities
+2012,2011,4,non_life,_market,,profit_after_tax,nl_total,profit_after_tax,-18000000.0,data/raw/annual_report_2012.pdf,33,Operating results / assets and liabilities
+2012,2011,4,non_life,_market,,total_assets,nl_total,total_assets,10580100000.0,data/raw/annual_report_2012.pdf,33,Operating results / assets and liabilities
+2012,2011,4,non_life,_market,,Net commission,nl_property,commission,2800000.0,data/raw/annual_report_2012.pdf,33,derived: earned premium - net claims - underwriting result
+2012,2011,4,non_life,_market,,Net commission,nl_motor,commission,397500000.0,data/raw/annual_report_2012.pdf,33,derived: earned premium - net claims - underwriting result
+2012,2011,4,non_life,_market,,Net commission,nl_accident,commission,67800000.0,data/raw/annual_report_2012.pdf,33,derived: earned premium - net claims - underwriting result
+2012,2011,4,non_life,_market,,Net commission,nl_other,commission,35300000.0,data/raw/annual_report_2012.pdf,33,derived: earned premium - net claims - underwriting result
+2012,2011,4,non_life,_market,,Net commission,nl_total,commission,503400000.0,data/raw/annual_report_2012.pdf,33,derived: earned premium - net claims - underwriting result
+2016,2012,4,non_life,_market,,management_expenses,nl_total,management_expenses,2709000000.0,data/raw/annual_report_2016.pdf,92,Operating results / assets and liabilities
+2016,2012,4,non_life,_market,,investment_income,nl_total,investment_income,2053200000.0,data/raw/annual_report_2016.pdf,92,Operating results / assets and liabilities
+2016,2012,4,non_life,_market,,profit_before_tax,nl_total,profit_before_tax,1901300000.0,data/raw/annual_report_2016.pdf,92,Operating results / assets and liabilities
+2016,2012,4,non_life,_market,,profit_after_tax,nl_total,profit_after_tax,1470400000.0,data/raw/annual_report_2016.pdf,92,Operating results / assets and liabilities
+2016,2012,4,non_life,_market,,total_assets,nl_total,total_assets,12204500000.0,data/raw/annual_report_2016.pdf,92,Operating results / assets and liabilities
+2016,2012,4,non_life,_market,,Net commission,nl_property,commission,-38100000.0,data/raw/annual_report_2016.pdf,92,derived: earned premium - net claims - underwriting result
+2016,2012,4,non_life,_market,,Net commission,nl_motor,commission,445300000.0,data/raw/annual_report_2016.pdf,92,derived: earned premium - net claims - underwriting result
+2016,2012,4,non_life,_market,,Net commission,nl_accident,commission,58900000.0,data/raw/annual_report_2016.pdf,92,derived: earned premium - net claims - underwriting result
+2016,2012,4,non_life,_market,,Net commission,nl_other,commission,-72300000.0,data/raw/annual_report_2016.pdf,92,derived: earned premium - net claims - underwriting result
+2016,2012,4,non_life,_market,,Net commission,nl_total,commission,393900000.0,data/raw/annual_report_2016.pdf,92,derived: earned premium - net claims - underwriting result
+2016,2013,4,non_life,_market,,management_expenses,nl_total,management_expenses,3654800000.0,data/raw/annual_report_2016.pdf,92,Operating results / assets and liabilities
+2016,2013,4,non_life,_market,,investment_income,nl_total,investment_income,3539300000.0,data/raw/annual_report_2016.pdf,92,Operating results / assets and liabilities
+2016,2013,4,non_life,_market,,profit_before_tax,nl_total,profit_before_tax,4055600000.0,data/raw/annual_report_2016.pdf,92,Operating results / assets and liabilities
+2016,2013,4,non_life,_market,,profit_after_tax,nl_total,profit_after_tax,3158100000.0,data/raw/annual_report_2016.pdf,92,Operating results / assets and liabilities
+2016,2013,4,non_life,_market,,total_assets,nl_total,total_assets,18907000000.0,data/raw/annual_report_2016.pdf,92,Operating results / assets and liabilities
+2016,2013,4,non_life,_market,,Net commission,nl_property,commission,-32800000.0,data/raw/annual_report_2016.pdf,92,derived: earned premium - net claims - underwriting result
+2016,2013,4,non_life,_market,,Net commission,nl_motor,commission,717700000.0,data/raw/annual_report_2016.pdf,92,derived: earned premium - net claims - underwriting result
+2016,2013,4,non_life,_market,,Net commission,nl_accident,commission,70800000.0,data/raw/annual_report_2016.pdf,92,derived: earned premium - net claims - underwriting result
+2016,2013,4,non_life,_market,,Net commission,nl_other,commission,-111100000.0,data/raw/annual_report_2016.pdf,92,derived: earned premium - net claims - underwriting result
+2016,2013,4,non_life,_market,,Net commission,nl_total,commission,644800000.0,data/raw/annual_report_2016.pdf,92,derived: earned premium - net claims - underwriting result
+2016,2014,4,non_life,_market,,management_expenses,nl_total,management_expenses,5150300000.0,data/raw/annual_report_2016.pdf,92,Operating results / assets and liabilities
+2016,2014,4,non_life,_market,,investment_income,nl_total,investment_income,2963200000.0,data/raw/annual_report_2016.pdf,92,Operating results / assets and liabilities
+2016,2014,4,non_life,_market,,profit_before_tax,nl_total,profit_before_tax,4280900000.0,data/raw/annual_report_2016.pdf,92,Operating results / assets and liabilities
+2016,2014,4,non_life,_market,,profit_after_tax,nl_total,profit_after_tax,3092100000.0,data/raw/annual_report_2016.pdf,92,Operating results / assets and liabilities
+2016,2014,4,non_life,_market,,total_assets,nl_total,total_assets,25145900000.0,data/raw/annual_report_2016.pdf,92,Operating results / assets and liabilities
+2016,2014,4,non_life,_market,,Net commission,nl_property,commission,-1600000.0,data/raw/annual_report_2016.pdf,92,derived: earned premium - net claims - underwriting result
+2016,2014,4,non_life,_market,,Net commission,nl_motor,commission,999100000.0,data/raw/annual_report_2016.pdf,92,derived: earned premium - net claims - underwriting result
+2016,2014,4,non_life,_market,,Net commission,nl_accident,commission,137300000.0,data/raw/annual_report_2016.pdf,92,derived: earned premium - net claims - underwriting result
+2016,2014,4,non_life,_market,,Net commission,nl_other,commission,-70400000.0,data/raw/annual_report_2016.pdf,92,derived: earned premium - net claims - underwriting result
+2016,2014,4,non_life,_market,,Net commission,nl_total,commission,1064400000.0,data/raw/annual_report_2016.pdf,92,derived: earned premium - net claims - underwriting result
+2016,2015,4,non_life,_market,,management_expenses,nl_total,management_expenses,6360100000.0,data/raw/annual_report_2016.pdf,92,Operating results / assets and liabilities
+2016,2015,4,non_life,_market,,investment_income,nl_total,investment_income,3096700000.0,data/raw/annual_report_2016.pdf,92,Operating results / assets and liabilities
+2016,2015,4,non_life,_market,,profit_before_tax,nl_total,profit_before_tax,4404100000.0,data/raw/annual_report_2016.pdf,92,Operating results / assets and liabilities
+2016,2015,4,non_life,_market,,profit_after_tax,nl_total,profit_after_tax,3033100000.0,data/raw/annual_report_2016.pdf,92,Operating results / assets and liabilities
+2016,2015,4,non_life,_market,,total_assets,nl_total,total_assets,29847900000.0,data/raw/annual_report_2016.pdf,92,Operating results / assets and liabilities
+2016,2015,4,non_life,_market,,Net commission,nl_property,commission,5600000.0,data/raw/annual_report_2016.pdf,92,derived: earned premium - net claims - underwriting result
+2016,2015,4,non_life,_market,,Net commission,nl_motor,commission,1191900000.0,data/raw/annual_report_2016.pdf,92,derived: earned premium - net claims - underwriting result
+2016,2015,4,non_life,_market,,Net commission,nl_accident,commission,139100000.0,data/raw/annual_report_2016.pdf,92,derived: earned premium - net claims - underwriting result
+2016,2015,4,non_life,_market,,Net commission,nl_other,commission,-3300000.0,data/raw/annual_report_2016.pdf,92,derived: earned premium - net claims - underwriting result
+2016,2015,4,non_life,_market,,Net commission,nl_total,commission,1333200000.0,data/raw/annual_report_2016.pdf,92,derived: earned premium - net claims - underwriting result
+2020,2016,4,non_life,_market,,management_expenses,nl_total,management_expenses,9538300000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2016,4,non_life,_market,,investment_income,nl_total,investment_income,3781000000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2016,4,non_life,_market,,profit_before_tax,nl_total,profit_before_tax,3414100000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2016,4,non_life,_market,,profit_after_tax,nl_total,profit_after_tax,2242900000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2016,4,non_life,_market,,total_assets,nl_total,total_assets,38106900000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2016,4,non_life,_market,,Net commission,nl_property,commission,-37400000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2016,4,non_life,_market,,Net commission,nl_motor,commission,1221100000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2016,4,non_life,_market,,Net commission,nl_accident,commission,148500000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2016,4,non_life,_market,,Net commission,nl_other,commission,-121700000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2016,4,non_life,_market,,Net commission,nl_total,commission,1210400000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2017,4,non_life,_market,,management_expenses,nl_total,management_expenses,11757700000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2017,4,non_life,_market,,investment_income,nl_total,investment_income,4365700000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2017,4,non_life,_market,,profit_before_tax,nl_total,profit_before_tax,4175700000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2017,4,non_life,_market,,profit_after_tax,nl_total,profit_after_tax,2745100000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2017,4,non_life,_market,,total_assets,nl_total,total_assets,42939000000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2017,4,non_life,_market,,Net commission,nl_property,commission,25700000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2017,4,non_life,_market,,Net commission,nl_motor,commission,1587400000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2017,4,non_life,_market,,Net commission,nl_accident,commission,268000000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2017,4,non_life,_market,,Net commission,nl_other,commission,-259900000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2017,4,non_life,_market,,Net commission,nl_total,commission,1621100000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2018,4,non_life,_market,,management_expenses,nl_total,management_expenses,13197900000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2018,4,non_life,_market,,investment_income,nl_total,investment_income,3809800000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2018,4,non_life,_market,,profit_before_tax,nl_total,profit_before_tax,3556100000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2018,4,non_life,_market,,profit_after_tax,nl_total,profit_after_tax,2394300000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2018,4,non_life,_market,,total_assets,nl_total,total_assets,49787300000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2018,4,non_life,_market,,Net commission,nl_property,commission,-88900000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2018,4,non_life,_market,,Net commission,nl_motor,commission,1844600000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2018,4,non_life,_market,,Net commission,nl_accident,commission,235100000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2018,4,non_life,_market,,Net commission,nl_other,commission,68700000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2018,4,non_life,_market,,Net commission,nl_total,commission,2059400000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2019,4,non_life,_market,,management_expenses,nl_total,management_expenses,13749200000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2019,4,non_life,_market,,investment_income,nl_total,investment_income,3599000000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2019,4,non_life,_market,,profit_before_tax,nl_total,profit_before_tax,4318600000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2019,4,non_life,_market,,profit_after_tax,nl_total,profit_after_tax,3005800000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2019,4,non_life,_market,,total_assets,nl_total,total_assets,55500400000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2019,4,non_life,_market,,Net commission,nl_property,commission,-586100000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2019,4,non_life,_market,,Net commission,nl_motor,commission,2159000000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2019,4,non_life,_market,,Net commission,nl_accident,commission,279900000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2019,4,non_life,_market,,Net commission,nl_other,commission,-302600000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2019,4,non_life,_market,,Net commission,nl_total,commission,1550200000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2020,4,non_life,_market,,management_expenses,nl_total,management_expenses,14685100000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2020,4,non_life,_market,,investment_income,nl_total,investment_income,3942100000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2020,4,non_life,_market,,profit_before_tax,nl_total,profit_before_tax,5689300000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2020,4,non_life,_market,,profit_after_tax,nl_total,profit_after_tax,4074600000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2020,4,non_life,_market,,total_assets,nl_total,total_assets,69951200000.0,data/raw/annual_report_2020.pdf,37,Operating results / assets and liabilities
+2020,2020,4,non_life,_market,,Net commission,nl_property,commission,-126900000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2020,4,non_life,_market,,Net commission,nl_motor,commission,1894800000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2020,4,non_life,_market,,Net commission,nl_accident,commission,238000000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2020,4,non_life,_market,,Net commission,nl_other,commission,1700000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2020,2020,4,non_life,_market,,Net commission,nl_total,commission,2007800000.0,data/raw/annual_report_2020.pdf,37,derived: earned premium - net claims - underwriting result
+2023,2021,4,non_life,_market,,management_expenses,nl_total,management_expenses,17532100000.0,data/raw/annual_report_2023.pdf,35,Operating results / assets and liabilities
+2023,2021,4,non_life,_market,,investment_income,nl_total,investment_income,8314700000.0,data/raw/annual_report_2023.pdf,35,Operating results / assets and liabilities
+2023,2021,4,non_life,_market,,profit_before_tax,nl_total,profit_before_tax,6280700000.0,data/raw/annual_report_2023.pdf,35,Operating results / assets and liabilities
+2023,2021,4,non_life,_market,,profit_after_tax,nl_total,profit_after_tax,4942500000.0,data/raw/annual_report_2023.pdf,35,Operating results / assets and liabilities
+2023,2021,4,non_life,_market,,total_assets,nl_total,total_assets,77562600000.0,data/raw/annual_report_2023.pdf,35,Operating results / assets and liabilities
+2023,2021,4,non_life,_market,,Net commission,nl_property,commission,-207500000.0,data/raw/annual_report_2023.pdf,35,derived: earned premium - net claims - underwriting result
+2023,2021,4,non_life,_market,,Net commission,nl_motor,commission,2164000000.0,data/raw/annual_report_2023.pdf,35,derived: earned premium - net claims - underwriting result
+2023,2021,4,non_life,_market,,Net commission,nl_accident,commission,167700000.0,data/raw/annual_report_2023.pdf,35,derived: earned premium - net claims - underwriting result
+2023,2021,4,non_life,_market,,Net commission,nl_other,commission,-221300000.0,data/raw/annual_report_2023.pdf,35,derived: earned premium - net claims - underwriting result
+2023,2021,4,non_life,_market,,Net commission,nl_total,commission,1902800000.0,data/raw/annual_report_2023.pdf,35,derived: earned premium - net claims - underwriting result
+2023,2022,4,non_life,_market,,management_expenses,nl_total,management_expenses,18186700000.0,data/raw/annual_report_2023.pdf,35,Operating results / assets and liabilities
+2023,2022,4,non_life,_market,,investment_income,nl_total,investment_income,7518500000.0,data/raw/annual_report_2023.pdf,35,Operating results / assets and liabilities
+2023,2022,4,non_life,_market,,profit_before_tax,nl_total,profit_before_tax,6930700000.0,data/raw/annual_report_2023.pdf,35,Operating results / assets and liabilities
+2023,2022,4,non_life,_market,,profit_after_tax,nl_total,profit_after_tax,5364600000.0,data/raw/annual_report_2023.pdf,35,Operating results / assets and liabilities
+2023,2022,4,non_life,_market,,total_assets,nl_total,total_assets,88871500000.0,data/raw/annual_report_2023.pdf,35,Operating results / assets and liabilities
+2023,2022,4,non_life,_market,,Net commission,nl_property,commission,-166800000.0,data/raw/annual_report_2023.pdf,35,derived: earned premium - net claims - underwriting result
+2023,2022,4,non_life,_market,,Net commission,nl_motor,commission,2545400000.0,data/raw/annual_report_2023.pdf,35,derived: earned premium - net claims - underwriting result
+2023,2022,4,non_life,_market,,Net commission,nl_accident,commission,-1141200000.0,data/raw/annual_report_2023.pdf,35,derived: earned premium - net claims - underwriting result
+2023,2022,4,non_life,_market,,Net commission,nl_other,commission,400000000.0,data/raw/annual_report_2023.pdf,35,derived: earned premium - net claims - underwriting result
+2023,2022,4,non_life,_market,,Net commission,nl_total,commission,1646400000.0,data/raw/annual_report_2023.pdf,35,derived: earned premium - net claims - underwriting result
+2023,2023,4,non_life,_market,,management_expenses,nl_total,management_expenses,23061900000.0,data/raw/annual_report_2023.pdf,35,Operating results / assets and liabilities
+2023,2023,4,non_life,_market,,investment_income,nl_total,investment_income,13019400000.0,data/raw/annual_report_2023.pdf,35,Operating results / assets and liabilities
+2023,2023,4,non_life,_market,,profit_before_tax,nl_total,profit_before_tax,10676700000.0,data/raw/annual_report_2023.pdf,35,Operating results / assets and liabilities
+2023,2023,4,non_life,_market,,profit_after_tax,nl_total,profit_after_tax,9521700000.0,data/raw/annual_report_2023.pdf,35,Operating results / assets and liabilities
+2023,2023,4,non_life,_market,,total_assets,nl_total,total_assets,106356100000.0,data/raw/annual_report_2023.pdf,35,Operating results / assets and liabilities
+2023,2023,4,non_life,_market,,Net commission,nl_property,commission,458200000.0,data/raw/annual_report_2023.pdf,35,derived: earned premium - net claims - underwriting result
+2023,2023,4,non_life,_market,,Net commission,nl_motor,commission,3146100000.0,data/raw/annual_report_2023.pdf,35,derived: earned premium - net claims - underwriting result
+2023,2023,4,non_life,_market,,Net commission,nl_accident,commission,-1068700000.0,data/raw/annual_report_2023.pdf,35,derived: earned premium - net claims - underwriting result
+2023,2023,4,non_life,_market,,Net commission,nl_other,commission,-610700000.0,data/raw/annual_report_2023.pdf,35,derived: earned premium - net claims - underwriting result
+2023,2023,4,non_life,_market,,Net commission,nl_total,commission,1924800000.0,data/raw/annual_report_2023.pdf,35,derived: earned premium - net claims - underwriting result
+2025,2024,4,non_life,_market,,Fire,nl_property,gross_premium,24495000000.0,data/raw/annual_report_2025.pdf,71,Table 11.13
+2025,2024,4,non_life,_market,,Motor,nl_motor,gross_premium,52714200000.0,data/raw/annual_report_2025.pdf,71,Table 11.13
+2025,2024,4,non_life,_market,,Personal accident,nl_accident,gross_premium,10974800000.0,data/raw/annual_report_2025.pdf,71,Table 11.13
+2025,2024,4,non_life,_market,,Agriculture,nl_agriculture,gross_premium,960000000.0,data/raw/annual_report_2025.pdf,71,Table 11.13
+2025,2024,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,9962100000.0,data/raw/annual_report_2025.pdf,71,Table 11.13
+2025,2024,4,non_life,_market,,Total,nl_total,gross_premium,99106000000.0,data/raw/annual_report_2025.pdf,71,Table 11.13
+2025,2025,4,non_life,_market,,Fire,nl_property,gross_premium,28378300000.0,data/raw/annual_report_2025.pdf,71,Table 11.13
+2025,2025,4,non_life,_market,,Motor,nl_motor,gross_premium,76881400000.0,data/raw/annual_report_2025.pdf,71,Table 11.13
+2025,2025,4,non_life,_market,,Personal accident,nl_accident,gross_premium,16572700000.0,data/raw/annual_report_2025.pdf,71,Table 11.13
+2025,2025,4,non_life,_market,,Agriculture,nl_agriculture,gross_premium,1225600000.0,data/raw/annual_report_2025.pdf,71,Table 11.13
+2025,2025,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,4414600000.0,data/raw/annual_report_2025.pdf,71,Table 11.13
+2025,2025,4,non_life,_market,,Total,nl_total,gross_premium,127472600000.0,data/raw/annual_report_2025.pdf,71,Table 11.13
+2025,2024,4,non_life,_market,,Fire,nl_property,insurance_revenue,26819400000.0,data/raw/annual_report_2025.pdf,72,Appendix table (IFRS 17 basis)
+2025,2024,4,non_life,_market,,Motor,nl_motor,insurance_revenue,56002800000.0,data/raw/annual_report_2025.pdf,72,Appendix table (IFRS 17 basis)
+2025,2024,4,non_life,_market,,Personal accident,nl_accident,insurance_revenue,13499000000.0,data/raw/annual_report_2025.pdf,72,Appendix table (IFRS 17 basis)
+2025,2024,4,non_life,_market,,Agriculture,nl_agriculture,insurance_revenue,960000000.0,data/raw/annual_report_2025.pdf,72,Appendix table (IFRS 17 basis)
+2025,2024,4,non_life,_market,,Miscellaneous,nl_other,insurance_revenue,16472300000.0,data/raw/annual_report_2025.pdf,72,Appendix table (IFRS 17 basis)
+2025,2024,4,non_life,_market,,Total,nl_total,insurance_revenue,113753500000.0,data/raw/annual_report_2025.pdf,72,Appendix table (IFRS 17 basis)
+2025,2025,4,non_life,_market,,Total,nl_total,insurance_revenue,144957900000.0,data/raw/annual_report_2025.pdf,72,Appendix table (IFRS 17 basis)
+2025,2024,4,non_life,_market,,Fire,nl_property,insurance_service_result,7051600000.0,data/raw/annual_report_2025.pdf,73,Appendix table (IFRS 17 basis)
+2025,2024,4,non_life,_market,,Motor,nl_motor,insurance_service_result,11716500000.0,data/raw/annual_report_2025.pdf,73,Appendix table (IFRS 17 basis)
+2025,2024,4,non_life,_market,,Personal accident,nl_accident,insurance_service_result,1787800000.0,data/raw/annual_report_2025.pdf,73,Appendix table (IFRS 17 basis)
+2025,2024,4,non_life,_market,,Agriculture,nl_agriculture,insurance_service_result,-93300000.0,data/raw/annual_report_2025.pdf,73,Appendix table (IFRS 17 basis)
+2025,2024,4,non_life,_market,,Miscellaneous,nl_other,insurance_service_result,-3193500000.0,data/raw/annual_report_2025.pdf,73,Appendix table (IFRS 17 basis)
+2025,2024,4,non_life,_market,,Total,nl_total,insurance_service_result,17269100000.0,data/raw/annual_report_2025.pdf,73,Appendix table (IFRS 17 basis)
+2025,2025,4,non_life,_market,,Fire,nl_property,insurance_service_result,577500000.0,data/raw/annual_report_2025.pdf,73,Appendix table (IFRS 17 basis)
+2025,2025,4,non_life,_market,,Motor,nl_motor,insurance_service_result,16818100000.0,data/raw/annual_report_2025.pdf,73,Appendix table (IFRS 17 basis)
+2025,2025,4,non_life,_market,,Personal accident,nl_accident,insurance_service_result,4865100000.0,data/raw/annual_report_2025.pdf,73,Appendix table (IFRS 17 basis)
+2025,2025,4,non_life,_market,,Agriculture,nl_agriculture,insurance_service_result,197500000.0,data/raw/annual_report_2025.pdf,73,Appendix table (IFRS 17 basis)
+2025,2025,4,non_life,_market,,Miscellaneous,nl_other,insurance_service_result,-1357200000.0,data/raw/annual_report_2025.pdf,73,Appendix table (IFRS 17 basis)
+2025,2025,4,non_life,_market,,Total,nl_total,insurance_service_result,23618300000.0,data/raw/annual_report_2025.pdf,73,Appendix table (IFRS 17 basis)
+2025,2024,4,non_life,_market,,Total,nl_total,ceded_premium,32681200000.0,data/raw/annual_report_2025.pdf,72,Appendix table (IFRS 17 basis)
+2025,2025,4,non_life,_market,,Total,nl_total,ceded_premium,41748400000.0,data/raw/annual_report_2025.pdf,72,Appendix table (IFRS 17 basis)
+2025,2024,4,non_life,_market,,Total,nl_total,claims_paid,26177600000.0,data/raw/annual_report_2025.pdf,72,Appendix table (IFRS 17 basis)
+2025,2025,4,non_life,_market,,Total,nl_total,claims_paid,46222600000.0,data/raw/annual_report_2025.pdf,72,Appendix table (IFRS 17 basis)
+2025,2024,4,non_life,_market,,Total,nl_total,insurance_service_expenses,87294600000.0,data/raw/annual_report_2025.pdf,72,Appendix table (IFRS 17 basis)
+2025,2025,4,non_life,_market,,Total,nl_total,insurance_service_expenses,80024100000.0,data/raw/annual_report_2025.pdf,72,Appendix table (IFRS 17 basis)
+2025,2024,4,non_life,_market,,Total,nl_total,investment_income,16221100000.0,data/raw/annual_report_2025.pdf,72,Appendix table (IFRS 17 basis)
+2025,2025,4,non_life,_market,,Total,nl_total,investment_income,58121100000.0,data/raw/annual_report_2025.pdf,72,Appendix table (IFRS 17 basis)
+2025,2024,4,non_life,_market,,Total,nl_total,profit_before_tax,19652500000.0,data/raw/annual_report_2025.pdf,72,Appendix table (IFRS 17 basis)
+2025,2025,4,non_life,_market,,Total,nl_total,profit_before_tax,62984000000.0,data/raw/annual_report_2025.pdf,72,Appendix table (IFRS 17 basis)
+2025,2024,4,non_life,_market,,Total,nl_total,profit_after_tax,15041100000.0,data/raw/annual_report_2025.pdf,72,Appendix table (IFRS 17 basis)
+2025,2025,4,non_life,_market,,Total,nl_total,profit_after_tax,53067900000.0,data/raw/annual_report_2025.pdf,72,Appendix table (IFRS 17 basis)
+2025,2024,4,non_life,_market,,Total,nl_total,total_assets,171569000000.0,data/raw/annual_report_2025.pdf,74,Appendix table (IFRS 17 basis)
+2025,2025,4,non_life,_market,,Total,nl_total,total_assets,263815500000.0,data/raw/annual_report_2025.pdf,74,Appendix table (IFRS 17 basis)
+2026,2025,2,non_life,_market,,insurance_revenue,nl_total,insurance_revenue,66900000000.0,data/raw/stability_report_2026_06.pdf,35,"Text, half-year to June"
+2026,2025,2,non_life,_market,,profit_after_tax,nl_total,profit_after_tax,21200000000.0,data/raw/stability_report_2026_06.pdf,35,"Text, half-year to June"
+2026,2026,2,non_life,_market,,insurance_revenue,nl_total,insurance_revenue,78500000000.0,data/raw/stability_report_2026_06.pdf,35,"Text, half-year to June"
+2026,2026,2,non_life,_market,,profit_after_tax,nl_total,profit_after_tax,7400000000.0,data/raw/stability_report_2026_06.pdf,35,"Text, half-year to June"
+2026,2026,2,non_life,_market,,total_assets,nl_total,total_assets,315100000000.0,data/raw/stability_report_2026_06.pdf,35,"Text, half-year to June"
+2011,2011,4,non_life,britam_general_mw,britam,gross premium,nl_total,gross_premium,1071100000.0,data/raw/annual_report_2011.pdf,19,Market share table
+2011,2011,4,non_life,alliance_general_mw,alliance,gross premium,nl_total,gross_premium,1379100000.0,data/raw/annual_report_2011.pdf,19,Market share table
+2011,2011,4,non_life,libertas_general_mw,libertas,gross premium,nl_total,gross_premium,416000000.0,data/raw/annual_report_2011.pdf,19,Market share table
+2011,2011,4,non_life,nico_general_mw,nico,gross premium,nl_total,gross_premium,3534500000.0,data/raw/annual_report_2011.pdf,19,Market share table
+2011,2011,4,non_life,prime_general_mw,prime,gross premium,nl_total,gross_premium,1147900000.0,data/raw/annual_report_2011.pdf,19,Market share table
+2011,2011,4,non_life,reunion_general_mw,reunion,gross premium,nl_total,gross_premium,303400000.0,data/raw/annual_report_2011.pdf,19,Market share table
+2011,2011,4,non_life,united_general_mw,united,gross premium,nl_total,gross_premium,1881400000.0,data/raw/annual_report_2011.pdf,19,Market share table
+2011,2011,4,non_life,britam_general_mw,britam,total assets,nl_total,total_assets,1110600000.0,data/raw/annual_report_2011.pdf,19,Market share table
+2011,2011,4,non_life,alliance_general_mw,alliance,total assets,nl_total,total_assets,1929400000.0,data/raw/annual_report_2011.pdf,19,Market share table
+2011,2011,4,non_life,libertas_general_mw,libertas,total assets,nl_total,total_assets,600040000.0,data/raw/annual_report_2011.pdf,19,Market share table
+2011,2011,4,non_life,nico_general_mw,nico,total assets,nl_total,total_assets,4597500000.0,data/raw/annual_report_2011.pdf,19,Market share table
+2011,2011,4,non_life,prime_general_mw,prime,total assets,nl_total,total_assets,651600000.0,data/raw/annual_report_2011.pdf,19,Market share table
+2011,2011,4,non_life,reunion_general_mw,reunion,total assets,nl_total,total_assets,332300000.0,data/raw/annual_report_2011.pdf,19,Market share table
+2011,2011,4,non_life,united_general_mw,united,total assets,nl_total,total_assets,1358700000.0,data/raw/annual_report_2011.pdf,19,Market share table
+2012,2012,4,non_life,britam_general_mw,britam,gross premium,nl_total,gross_premium,1303100000.0,data/raw/annual_report_2012.pdf,34,Market share table
+2012,2012,4,non_life,alliance_general_mw,alliance,gross premium,nl_total,gross_premium,1824300000.0,data/raw/annual_report_2012.pdf,34,Market share table
+2012,2012,4,non_life,libertas_general_mw,libertas,gross premium,nl_total,gross_premium,536800000.0,data/raw/annual_report_2012.pdf,34,Market share table
+2012,2012,4,non_life,nico_general_mw,nico,gross premium,nl_total,gross_premium,4944900000.0,data/raw/annual_report_2012.pdf,34,Market share table
+2012,2012,4,non_life,prime_general_mw,prime,gross premium,nl_total,gross_premium,1161700000.0,data/raw/annual_report_2012.pdf,34,Market share table
+2012,2012,4,non_life,reunion_general_mw,reunion,gross premium,nl_total,gross_premium,509100000.0,data/raw/annual_report_2012.pdf,34,Market share table
+2012,2012,4,non_life,united_general_mw,united,gross premium,nl_total,gross_premium,2603100000.0,data/raw/annual_report_2012.pdf,34,Market share table
+2012,2012,4,non_life,britam_general_mw,britam,total assets,nl_total,total_assets,1411400000.0,data/raw/annual_report_2012.pdf,34,Market share table
+2012,2012,4,non_life,alliance_general_mw,alliance,total assets,nl_total,total_assets,2122300000.0,data/raw/annual_report_2012.pdf,34,Market share table
+2012,2012,4,non_life,libertas_general_mw,libertas,total assets,nl_total,total_assets,770000000.0,data/raw/annual_report_2012.pdf,34,Market share table
+2012,2012,4,non_life,nico_general_mw,nico,total assets,nl_total,total_assets,5127000000.0,data/raw/annual_report_2012.pdf,34,Market share table
+2012,2012,4,non_life,prime_general_mw,prime,total assets,nl_total,total_assets,566000000.0,data/raw/annual_report_2012.pdf,34,Market share table
+2012,2012,4,non_life,reunion_general_mw,reunion,total assets,nl_total,total_assets,440300000.0,data/raw/annual_report_2012.pdf,34,Market share table
+2012,2012,4,non_life,united_general_mw,united,total assets,nl_total,total_assets,1610700000.0,data/raw/annual_report_2012.pdf,34,Market share table
+2013,2013,4,non_life,britam_general_mw,britam,gross premium,nl_total,gross_premium,2074000000.0,data/raw/annual_report_2013.pdf,61,Market share table
+2013,2013,4,non_life,alliance_general_mw,alliance,gross premium,nl_total,gross_premium,3070200000.0,data/raw/annual_report_2013.pdf,61,Market share table
+2013,2013,4,non_life,libertas_general_mw,libertas,gross premium,nl_total,gross_premium,970200000.0,data/raw/annual_report_2013.pdf,61,Market share table
+2013,2013,4,non_life,nico_general_mw,nico,gross premium,nl_total,gross_premium,7693400000.0,data/raw/annual_report_2013.pdf,61,Market share table
+2013,2013,4,non_life,prime_general_mw,prime,gross premium,nl_total,gross_premium,2204600000.0,data/raw/annual_report_2013.pdf,61,Market share table
+2013,2013,4,non_life,reunion_general_mw,reunion,gross premium,nl_total,gross_premium,866600000.0,data/raw/annual_report_2013.pdf,61,Market share table
+2013,2013,4,non_life,united_general_mw,united,gross premium,nl_total,gross_premium,3394600000.0,data/raw/annual_report_2013.pdf,61,Market share table
+2013,2013,4,non_life,britam_general_mw,britam,total assets,nl_total,total_assets,1552500000.0,data/raw/annual_report_2013.pdf,61,Market share table
+2013,2013,4,non_life,alliance_general_mw,alliance,total assets,nl_total,total_assets,3521000000.0,data/raw/annual_report_2013.pdf,61,Market share table
+2013,2013,4,non_life,libertas_general_mw,libertas,total assets,nl_total,total_assets,908600000.0,data/raw/annual_report_2013.pdf,61,Market share table
+2013,2013,4,non_life,nico_general_mw,nico,total assets,nl_total,total_assets,7905400000.0,data/raw/annual_report_2013.pdf,61,Market share table
+2013,2013,4,non_life,prime_general_mw,prime,total assets,nl_total,total_assets,1416000000.0,data/raw/annual_report_2013.pdf,61,Market share table
+2013,2013,4,non_life,reunion_general_mw,reunion,total assets,nl_total,total_assets,825000000.0,data/raw/annual_report_2013.pdf,61,Market share table
+2013,2013,4,non_life,united_general_mw,united,total assets,nl_total,total_assets,2649400000.0,data/raw/annual_report_2013.pdf,61,Market share table
+2014,2014,4,non_life,britam_general_mw,britam,gross premium,nl_total,gross_premium,2771500000.0,data/raw/annual_report_2014.pdf,66,Market share table
+2014,2014,4,non_life,alliance_general_mw,alliance,gross premium,nl_total,gross_premium,3349100000.0,data/raw/annual_report_2014.pdf,66,Market share table
+2014,2014,4,non_life,libertas_general_mw,libertas,gross premium,nl_total,gross_premium,1241100000.0,data/raw/annual_report_2014.pdf,66,Market share table
+2014,2014,4,non_life,nico_general_mw,nico,gross premium,nl_total,gross_premium,9621100000.0,data/raw/annual_report_2014.pdf,66,Market share table
+2014,2014,4,non_life,prime_general_mw,prime,gross premium,nl_total,gross_premium,3819500000.0,data/raw/annual_report_2014.pdf,66,Market share table
+2014,2014,4,non_life,reunion_general_mw,reunion,gross premium,nl_total,gross_premium,1339100000.0,data/raw/annual_report_2014.pdf,66,Market share table
+2014,2014,4,non_life,united_general_mw,united,gross premium,nl_total,gross_premium,4307700000.0,data/raw/annual_report_2014.pdf,66,Market share table
+2014,2014,4,non_life,britam_general_mw,britam,total assets,nl_total,total_assets,2024800000.0,data/raw/annual_report_2014.pdf,66,Market share table
+2014,2014,4,non_life,alliance_general_mw,alliance,total assets,nl_total,total_assets,4391000000.0,data/raw/annual_report_2014.pdf,66,Market share table
+2014,2014,4,non_life,libertas_general_mw,libertas,total assets,nl_total,total_assets,1290000000.0,data/raw/annual_report_2014.pdf,66,Market share table
+2014,2014,4,non_life,nico_general_mw,nico,total assets,nl_total,total_assets,10501000000.0,data/raw/annual_report_2014.pdf,66,Market share table
+2014,2014,4,non_life,prime_general_mw,prime,total assets,nl_total,total_assets,2003300000.0,data/raw/annual_report_2014.pdf,66,Market share table
+2014,2014,4,non_life,reunion_general_mw,reunion,total assets,nl_total,total_assets,1169200000.0,data/raw/annual_report_2014.pdf,66,Market share table
+2014,2014,4,non_life,united_general_mw,united,total assets,nl_total,total_assets,3766600000.0,data/raw/annual_report_2014.pdf,66,Market share table
+2015,2015,4,non_life,britam_general_mw,britam,gross premium,nl_total,gross_premium,3214700000.0,data/raw/annual_report_2015.pdf,44,Market share table
+2015,2015,4,non_life,alliance_general_mw,alliance,gross premium,nl_total,gross_premium,3695000000.0,data/raw/annual_report_2015.pdf,44,Market share table
+2015,2015,4,non_life,libertas_general_mw,libertas,gross premium,nl_total,gross_premium,1445900000.0,data/raw/annual_report_2015.pdf,44,Market share table
+2015,2015,4,non_life,nico_general_mw,nico,gross premium,nl_total,gross_premium,10103900000.0,data/raw/annual_report_2015.pdf,44,Market share table
+2015,2015,4,non_life,prime_general_mw,prime,gross premium,nl_total,gross_premium,4777600000.0,data/raw/annual_report_2015.pdf,44,Market share table
+2015,2015,4,non_life,reunion_general_mw,reunion,gross premium,nl_total,gross_premium,1868300000.0,data/raw/annual_report_2015.pdf,44,Market share table
+2015,2015,4,non_life,united_general_mw,united,gross premium,nl_total,gross_premium,4793800000.0,data/raw/annual_report_2015.pdf,44,Market share table
+2015,2015,4,non_life,britam_general_mw,britam,total assets,nl_total,total_assets,2440900000.0,data/raw/annual_report_2015.pdf,44,Market share table
+2015,2015,4,non_life,alliance_general_mw,alliance,total assets,nl_total,total_assets,5461100000.0,data/raw/annual_report_2015.pdf,44,Market share table
+2015,2015,4,non_life,libertas_general_mw,libertas,total assets,nl_total,total_assets,1646100000.0,data/raw/annual_report_2015.pdf,44,Market share table
+2015,2015,4,non_life,nico_general_mw,nico,total assets,nl_total,total_assets,11349700000.0,data/raw/annual_report_2015.pdf,44,Market share table
+2015,2015,4,non_life,prime_general_mw,prime,total assets,nl_total,total_assets,2565000000.0,data/raw/annual_report_2015.pdf,44,Market share table
+2015,2015,4,non_life,reunion_general_mw,reunion,total assets,nl_total,total_assets,1853100000.0,data/raw/annual_report_2015.pdf,44,Market share table
+2015,2015,4,non_life,united_general_mw,united,total assets,nl_total,total_assets,4532000000.0,data/raw/annual_report_2015.pdf,44,Market share table
+2016,2016,4,non_life,britam_general_mw,britam,gross premium,nl_total,gross_premium,4514000000.0,data/raw/annual_report_2016.pdf,93,Market share table
+2016,2016,4,non_life,coop_general_mw,coop,gross premium,nl_total,gross_premium,193900000.0,data/raw/annual_report_2016.pdf,93,Market share table
+2016,2016,4,non_life,alliance_general_mw,alliance,gross premium,nl_total,gross_premium,4041800000.0,data/raw/annual_report_2016.pdf,93,Market share table
+2016,2016,4,non_life,libertas_general_mw,libertas,gross premium,nl_total,gross_premium,1463300000.0,data/raw/annual_report_2016.pdf,93,Market share table
+2016,2016,4,non_life,nico_general_mw,nico,gross premium,nl_total,gross_premium,12517500000.0,data/raw/annual_report_2016.pdf,93,Market share table
+2016,2016,4,non_life,prime_general_mw,prime,gross premium,nl_total,gross_premium,4850600000.0,data/raw/annual_report_2016.pdf,93,Market share table
+2016,2016,4,non_life,reunion_general_mw,reunion,gross premium,nl_total,gross_premium,2644600000.0,data/raw/annual_report_2016.pdf,93,Market share table
+2016,2016,4,non_life,united_general_mw,united,gross premium,nl_total,gross_premium,5287400000.0,data/raw/annual_report_2016.pdf,93,Market share table
+2016,2016,4,non_life,britam_general_mw,britam,total assets,nl_total,total_assets,5580300000.0,data/raw/annual_report_2016.pdf,93,Market share table
+2016,2016,4,non_life,coop_general_mw,coop,total assets,nl_total,total_assets,276300000.0,data/raw/annual_report_2016.pdf,93,Market share table
+2016,2016,4,non_life,alliance_general_mw,alliance,total assets,nl_total,total_assets,6585500000.0,data/raw/annual_report_2016.pdf,93,Market share table
+2016,2016,4,non_life,libertas_general_mw,libertas,total assets,nl_total,total_assets,2517400000.0,data/raw/annual_report_2016.pdf,93,Market share table
+2016,2016,4,non_life,nico_general_mw,nico,total assets,nl_total,total_assets,13010300000.0,data/raw/annual_report_2016.pdf,93,Market share table
+2016,2016,4,non_life,prime_general_mw,prime,total assets,nl_total,total_assets,2670300000.0,data/raw/annual_report_2016.pdf,93,Market share table
+2016,2016,4,non_life,reunion_general_mw,reunion,total assets,nl_total,total_assets,2569000000.0,data/raw/annual_report_2016.pdf,93,Market share table
+2016,2016,4,non_life,united_general_mw,united,total assets,nl_total,total_assets,5163600000.0,data/raw/annual_report_2016.pdf,93,Market share table
+2017,2017,4,non_life,britam_general_mw,britam,gross premium,nl_total,gross_premium,5102100000.0,data/raw/annual_report_2017.pdf,66,Market share table
+2017,2017,4,non_life,coop_general_mw,coop,gross premium,nl_total,gross_premium,699400000.0,data/raw/annual_report_2017.pdf,66,Market share table
+2017,2017,4,non_life,alliance_general_mw,alliance,gross premium,nl_total,gross_premium,4863100000.0,data/raw/annual_report_2017.pdf,66,Market share table
+2017,2017,4,non_life,libertas_general_mw,libertas,gross premium,nl_total,gross_premium,1985200000.0,data/raw/annual_report_2017.pdf,66,Market share table
+2017,2017,4,non_life,nico_general_mw,nico,gross premium,nl_total,gross_premium,15017400000.0,data/raw/annual_report_2017.pdf,66,Market share table
+2017,2017,4,non_life,prime_general_mw,prime,gross premium,nl_total,gross_premium,5295100000.0,data/raw/annual_report_2017.pdf,66,Market share table
+2017,2017,4,non_life,reunion_general_mw,reunion,gross premium,nl_total,gross_premium,2395000000.0,data/raw/annual_report_2017.pdf,66,Market share table
+2017,2017,4,non_life,united_general_mw,united,gross premium,nl_total,gross_premium,6323000000.0,data/raw/annual_report_2017.pdf,66,Market share table
+2017,2017,4,non_life,britam_general_mw,britam,total assets,nl_total,total_assets,6099100000.0,data/raw/annual_report_2017.pdf,66,Market share table
+2017,2017,4,non_life,coop_general_mw,coop,total assets,nl_total,total_assets,804500000.0,data/raw/annual_report_2017.pdf,66,Market share table
+2017,2017,4,non_life,alliance_general_mw,alliance,total assets,nl_total,total_assets,7341100000.0,data/raw/annual_report_2017.pdf,66,Market share table
+2017,2017,4,non_life,libertas_general_mw,libertas,total assets,nl_total,total_assets,2906800000.0,data/raw/annual_report_2017.pdf,66,Market share table
+2017,2017,4,non_life,nico_general_mw,nico,total assets,nl_total,total_assets,14579900000.0,data/raw/annual_report_2017.pdf,66,Market share table
+2017,2017,4,non_life,prime_general_mw,prime,total assets,nl_total,total_assets,2411500000.0,data/raw/annual_report_2017.pdf,66,Market share table
+2017,2017,4,non_life,reunion_general_mw,reunion,total assets,nl_total,total_assets,3274200000.0,data/raw/annual_report_2017.pdf,66,Market share table
+2017,2017,4,non_life,united_general_mw,united,total assets,nl_total,total_assets,5618900000.0,data/raw/annual_report_2017.pdf,66,Market share table
+2018,2018,4,non_life,britam_general_mw,britam,gross premium,nl_total,gross_premium,6602600000.0,data/raw/annual_report_2018.pdf,34,Market share table
+2018,2018,4,non_life,coop_general_mw,coop,gross premium,nl_total,gross_premium,1097000000.0,data/raw/annual_report_2018.pdf,34,Market share table
+2018,2018,4,non_life,alliance_general_mw,alliance,gross premium,nl_total,gross_premium,5388700000.0,data/raw/annual_report_2018.pdf,34,Market share table
+2018,2018,4,non_life,libertas_general_mw,libertas,gross premium,nl_total,gross_premium,2302200000.0,data/raw/annual_report_2018.pdf,34,Market share table
+2018,2018,4,non_life,nico_general_mw,nico,gross premium,nl_total,gross_premium,17216600000.0,data/raw/annual_report_2018.pdf,34,Market share table
+2018,2018,4,non_life,prime_general_mw,prime,gross premium,nl_total,gross_premium,6344400000.0,data/raw/annual_report_2018.pdf,34,Market share table
+2018,2018,4,non_life,reunion_general_mw,reunion,gross premium,nl_total,gross_premium,3079300000.0,data/raw/annual_report_2018.pdf,34,Market share table
+2018,2018,4,non_life,united_general_mw,united,gross premium,nl_total,gross_premium,6115700000.0,data/raw/annual_report_2018.pdf,34,Market share table
+2018,2018,4,non_life,britam_general_mw,britam,total assets,nl_total,total_assets,7526600000.0,data/raw/annual_report_2018.pdf,34,Market share table
+2018,2018,4,non_life,coop_general_mw,coop,total assets,nl_total,total_assets,1331900000.0,data/raw/annual_report_2018.pdf,34,Market share table
+2018,2018,4,non_life,alliance_general_mw,alliance,total assets,nl_total,total_assets,8846500000.0,data/raw/annual_report_2018.pdf,34,Market share table
+2018,2018,4,non_life,libertas_general_mw,libertas,total assets,nl_total,total_assets,2576400000.0,data/raw/annual_report_2018.pdf,34,Market share table
+2018,2018,4,non_life,nico_general_mw,nico,total assets,nl_total,total_assets,16425600000.0,data/raw/annual_report_2018.pdf,34,Market share table
+2018,2018,4,non_life,prime_general_mw,prime,total assets,nl_total,total_assets,2310000000.0,data/raw/annual_report_2018.pdf,34,Market share table
+2018,2018,4,non_life,reunion_general_mw,reunion,total assets,nl_total,total_assets,3660400000.0,data/raw/annual_report_2018.pdf,34,Market share table
+2018,2018,4,non_life,united_general_mw,united,total assets,nl_total,total_assets,5783500000.0,data/raw/annual_report_2018.pdf,34,Market share table
+2019,2019,4,non_life,britam_general_mw,britam,gross premium,nl_total,gross_premium,7597500000.0,data/raw/annual_report_2019.pdf,35,Market share table
+2019,2019,4,non_life,coop_general_mw,coop,gross premium,nl_total,gross_premium,1406500000.0,data/raw/annual_report_2019.pdf,35,Market share table
+2019,2019,4,non_life,alliance_general_mw,alliance,gross premium,nl_total,gross_premium,6015200000.0,data/raw/annual_report_2019.pdf,35,Market share table
+2019,2019,4,non_life,libertas_general_mw,libertas,gross premium,nl_total,gross_premium,3868200000.0,data/raw/annual_report_2019.pdf,35,Market share table
+2019,2019,4,non_life,nico_general_mw,nico,gross premium,nl_total,gross_premium,18351700000.0,data/raw/annual_report_2019.pdf,35,Market share table
+2019,2019,4,non_life,prime_general_mw,prime,gross premium,nl_total,gross_premium,7484700000.0,data/raw/annual_report_2019.pdf,35,Market share table
+2019,2019,4,non_life,reunion_general_mw,reunion,gross premium,nl_total,gross_premium,4056500000.0,data/raw/annual_report_2019.pdf,35,Market share table
+2019,2019,4,non_life,united_general_mw,united,gross premium,nl_total,gross_premium,6206700000.0,data/raw/annual_report_2019.pdf,35,Market share table
+2019,2019,4,non_life,britam_general_mw,britam,total assets,nl_total,total_assets,8284700000.0,data/raw/annual_report_2019.pdf,35,Market share table
+2019,2019,4,non_life,coop_general_mw,coop,total assets,nl_total,total_assets,2273200000.0,data/raw/annual_report_2019.pdf,35,Market share table
+2019,2019,4,non_life,alliance_general_mw,alliance,total assets,nl_total,total_assets,9736100000.0,data/raw/annual_report_2019.pdf,35,Market share table
+2019,2019,4,non_life,libertas_general_mw,libertas,total assets,nl_total,total_assets,1950800000.0,data/raw/annual_report_2019.pdf,35,Market share table
+2019,2019,4,non_life,nico_general_mw,nico,total assets,nl_total,total_assets,18672100000.0,data/raw/annual_report_2019.pdf,35,Market share table
+2019,2019,4,non_life,prime_general_mw,prime,total assets,nl_total,total_assets,3258200000.0,data/raw/annual_report_2019.pdf,35,Market share table
+2019,2019,4,non_life,reunion_general_mw,reunion,total assets,nl_total,total_assets,4512500000.0,data/raw/annual_report_2019.pdf,35,Market share table
+2019,2019,4,non_life,united_general_mw,united,total assets,nl_total,total_assets,7116400000.0,data/raw/annual_report_2019.pdf,35,Market share table
+2020,2020,4,non_life,britam_general_mw,britam,gross premium,nl_total,gross_premium,8456500000.0,data/raw/annual_report_2020.pdf,38,Market share table
+2020,2020,4,non_life,coop_general_mw,coop,gross premium,nl_total,gross_premium,3221100000.0,data/raw/annual_report_2020.pdf,38,Market share table
+2020,2020,4,non_life,alliance_general_mw,alliance,gross premium,nl_total,gross_premium,5148000000.0,data/raw/annual_report_2020.pdf,38,Market share table
+2020,2020,4,non_life,libertas_general_mw,libertas,gross premium,nl_total,gross_premium,3923000000.0,data/raw/annual_report_2020.pdf,38,Market share table
+2020,2020,4,non_life,nico_general_mw,nico,gross premium,nl_total,gross_premium,19994000000.0,data/raw/annual_report_2020.pdf,38,Market share table
+2020,2020,4,non_life,prime_general_mw,prime,gross premium,nl_total,gross_premium,8244200000.0,data/raw/annual_report_2020.pdf,38,Market share table
+2020,2020,4,non_life,reunion_general_mw,reunion,gross premium,nl_total,gross_premium,4365600000.0,data/raw/annual_report_2020.pdf,38,Market share table
+2020,2020,4,non_life,united_general_mw,united,gross premium,nl_total,gross_premium,6780200000.0,data/raw/annual_report_2020.pdf,38,Market share table
+2020,2020,4,non_life,britam_general_mw,britam,total assets,nl_total,total_assets,10986100000.0,data/raw/annual_report_2020.pdf,38,Market share table
+2020,2020,4,non_life,coop_general_mw,coop,total assets,nl_total,total_assets,4124400000.0,data/raw/annual_report_2020.pdf,38,Market share table
+2020,2020,4,non_life,alliance_general_mw,alliance,total assets,nl_total,total_assets,11723600000.0,data/raw/annual_report_2020.pdf,38,Market share table
+2020,2020,4,non_life,libertas_general_mw,libertas,total assets,nl_total,total_assets,3522000000.0,data/raw/annual_report_2020.pdf,38,Market share table
+2020,2020,4,non_life,nico_general_mw,nico,total assets,nl_total,total_assets,21589600000.0,data/raw/annual_report_2020.pdf,38,Market share table
+2020,2020,4,non_life,prime_general_mw,prime,total assets,nl_total,total_assets,3921000000.0,data/raw/annual_report_2020.pdf,38,Market share table
+2020,2020,4,non_life,reunion_general_mw,reunion,total assets,nl_total,total_assets,5205900000.0,data/raw/annual_report_2020.pdf,38,Market share table
+2020,2020,4,non_life,united_general_mw,united,total assets,nl_total,total_assets,8878600000.0,data/raw/annual_report_2020.pdf,38,Market share table
+2022,2021,4,non_life,britam_general_mw,britam,gross premium,nl_total,gross_premium,8469300000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2021,4,non_life,coop_general_mw,coop,gross premium,nl_total,gross_premium,4033700000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2021,4,non_life,alliance_general_mw,alliance,gross premium,nl_total,gross_premium,5578100000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2021,4,non_life,libertas_general_mw,libertas,gross premium,nl_total,gross_premium,4588800000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2021,4,non_life,nico_general_mw,nico,gross premium,nl_total,gross_premium,22837200000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2021,4,non_life,prime_general_mw,prime,gross premium,nl_total,gross_premium,8540400000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2021,4,non_life,reunion_general_mw,reunion,gross premium,nl_total,gross_premium,4596900000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2021,4,non_life,united_general_mw,united,gross premium,nl_total,gross_premium,6440900000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2021,4,non_life,britam_general_mw,britam,total assets,nl_total,total_assets,11839400000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2021,4,non_life,coop_general_mw,coop,total assets,nl_total,total_assets,5250500000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2021,4,non_life,alliance_general_mw,alliance,total assets,nl_total,total_assets,13224400000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2021,4,non_life,libertas_general_mw,libertas,total assets,nl_total,total_assets,4489100000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2021,4,non_life,nico_general_mw,nico,total assets,nl_total,total_assets,23815600000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2021,4,non_life,prime_general_mw,prime,total assets,nl_total,total_assets,4146000000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2021,4,non_life,reunion_general_mw,reunion,total assets,nl_total,total_assets,5978200000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2021,4,non_life,united_general_mw,united,total assets,nl_total,total_assets,8819500000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2022,4,non_life,britam_general_mw,britam,gross premium,nl_total,gross_premium,9010500000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2022,4,non_life,coop_general_mw,coop,gross premium,nl_total,gross_premium,4609100000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2022,4,non_life,alliance_general_mw,alliance,gross premium,nl_total,gross_premium,7055500000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2022,4,non_life,libertas_general_mw,libertas,gross premium,nl_total,gross_premium,5571600000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2022,4,non_life,nico_general_mw,nico,gross premium,nl_total,gross_premium,23477200000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2022,4,non_life,prime_general_mw,prime,gross premium,nl_total,gross_premium,8688000000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2022,4,non_life,reunion_general_mw,reunion,gross premium,nl_total,gross_premium,5569000000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2022,4,non_life,united_general_mw,united,gross premium,nl_total,gross_premium,6679700000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2022,4,non_life,britam_general_mw,britam,total assets,nl_total,total_assets,14269800000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2022,4,non_life,coop_general_mw,coop,total assets,nl_total,total_assets,5669400000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2022,4,non_life,alliance_general_mw,alliance,total assets,nl_total,total_assets,15440900000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2022,4,non_life,libertas_general_mw,libertas,total assets,nl_total,total_assets,5284100000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2022,4,non_life,nico_general_mw,nico,total assets,nl_total,total_assets,26280300000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2022,4,non_life,prime_general_mw,prime,total assets,nl_total,total_assets,4603100000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2022,4,non_life,reunion_general_mw,reunion,total assets,nl_total,total_assets,6607300000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2022,2022,4,non_life,united_general_mw,united,total assets,nl_total,total_assets,10716400000.0,data/raw/annual_report_2022.pdf,40,Market share table
+2023,2023,4,non_life,britam_general_mw,britam,gross premium,nl_total,gross_premium,10384700000.0,data/raw/annual_report_2023.pdf,34,Market share table
+2023,2023,4,non_life,coop_general_mw,coop,gross premium,nl_total,gross_premium,5502400000.0,data/raw/annual_report_2023.pdf,34,Market share table
+2023,2023,4,non_life,alliance_general_mw,alliance,gross premium,nl_total,gross_premium,8043100000.0,data/raw/annual_report_2023.pdf,34,Market share table
+2023,2023,4,non_life,libertas_general_mw,libertas,gross premium,nl_total,gross_premium,6699200000.0,data/raw/annual_report_2023.pdf,34,Market share table
+2023,2023,4,non_life,nico_general_mw,nico,gross premium,nl_total,gross_premium,29091900000.0,data/raw/annual_report_2023.pdf,34,Market share table
+2023,2023,4,non_life,prime_general_mw,prime,gross premium,nl_total,gross_premium,9972500000.0,data/raw/annual_report_2023.pdf,34,Market share table
+2023,2023,4,non_life,reunion_general_mw,reunion,gross premium,nl_total,gross_premium,5616700000.0,data/raw/annual_report_2023.pdf,34,Market share table
+2023,2023,4,non_life,united_general_mw,united,gross premium,nl_total,gross_premium,8035000000.0,data/raw/annual_report_2023.pdf,34,Market share table
+2023,2023,4,non_life,britam_general_mw,britam,total assets,nl_total,total_assets,15283800000.0,data/raw/annual_report_2023.pdf,34,Market share table
+2023,2023,4,non_life,coop_general_mw,coop,total assets,nl_total,total_assets,8300500000.0,data/raw/annual_report_2023.pdf,34,Market share table
+2023,2023,4,non_life,alliance_general_mw,alliance,total assets,nl_total,total_assets,19008700000.0,data/raw/annual_report_2023.pdf,34,Market share table
+2023,2023,4,non_life,libertas_general_mw,libertas,total assets,nl_total,total_assets,5611700000.0,data/raw/annual_report_2023.pdf,34,Market share table
+2023,2023,4,non_life,nico_general_mw,nico,total assets,nl_total,total_assets,32432700000.0,data/raw/annual_report_2023.pdf,34,Market share table
+2023,2023,4,non_life,prime_general_mw,prime,total assets,nl_total,total_assets,4654100000.0,data/raw/annual_report_2023.pdf,34,Market share table
+2023,2023,4,non_life,reunion_general_mw,reunion,total assets,nl_total,total_assets,7597600000.0,data/raw/annual_report_2023.pdf,34,Market share table
+2023,2023,4,non_life,united_general_mw,united,total assets,nl_total,total_assets,13466900000.0,data/raw/annual_report_2023.pdf,34,Market share table
+2025,2024,4,non_life,britam_general_mw,britam,insurance revenue,nl_total,insurance_revenue,13800000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2024,4,non_life,coop_general_mw,coop,insurance revenue,nl_total,insurance_revenue,9200000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2024,4,non_life,alliance_general_mw,alliance,insurance revenue,nl_total,insurance_revenue,11400000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2024,4,non_life,libertas_general_mw,libertas,insurance revenue,nl_total,insurance_revenue,8200000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2024,4,non_life,nico_general_mw,nico,insurance revenue,nl_total,insurance_revenue,40900000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2024,4,non_life,prime_general_mw,prime,insurance revenue,nl_total,insurance_revenue,11900000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2024,4,non_life,reunion_general_mw,reunion,insurance revenue,nl_total,insurance_revenue,7900000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2024,4,non_life,united_general_mw,united,insurance revenue,nl_total,insurance_revenue,10600000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2024,4,non_life,britam_general_mw,britam,total assets,nl_total,total_assets,21600000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2024,4,non_life,coop_general_mw,coop,total assets,nl_total,total_assets,8900000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2024,4,non_life,alliance_general_mw,alliance,total assets,nl_total,total_assets,30600000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2024,4,non_life,libertas_general_mw,libertas,total assets,nl_total,total_assets,7500000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2024,4,non_life,nico_general_mw,nico,total assets,nl_total,total_assets,69000000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2024,4,non_life,prime_general_mw,prime,total assets,nl_total,total_assets,6300000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2024,4,non_life,reunion_general_mw,reunion,total assets,nl_total,total_assets,7500000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2024,4,non_life,united_general_mw,united,total assets,nl_total,total_assets,20300000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2025,4,non_life,britam_general_mw,britam,insurance revenue,nl_total,insurance_revenue,18700000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2025,4,non_life,coop_general_mw,coop,insurance revenue,nl_total,insurance_revenue,10500000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2025,4,non_life,alliance_general_mw,alliance,insurance revenue,nl_total,insurance_revenue,15300000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2025,4,non_life,libertas_general_mw,libertas,insurance revenue,nl_total,insurance_revenue,11400000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2025,4,non_life,nico_general_mw,nico,insurance revenue,nl_total,insurance_revenue,49500000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2025,4,non_life,prime_general_mw,prime,insurance revenue,nl_total,insurance_revenue,15300000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2025,4,non_life,reunion_general_mw,reunion,insurance revenue,nl_total,insurance_revenue,10400000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2025,4,non_life,united_general_mw,united,insurance revenue,nl_total,insurance_revenue,13800000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2025,4,non_life,britam_general_mw,britam,total assets,nl_total,total_assets,29100000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2025,4,non_life,coop_general_mw,coop,total assets,nl_total,total_assets,12500000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2025,4,non_life,alliance_general_mw,alliance,total assets,nl_total,total_assets,63200000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2025,4,non_life,libertas_general_mw,libertas,total assets,nl_total,total_assets,9500000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2025,4,non_life,nico_general_mw,nico,total assets,nl_total,total_assets,98300000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2025,4,non_life,prime_general_mw,prime,total assets,nl_total,total_assets,8000000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2025,4,non_life,reunion_general_mw,reunion,total assets,nl_total,total_assets,11100000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2025,2025,4,non_life,united_general_mw,united,total assets,nl_total,total_assets,32000000000.0,data/raw/annual_report_2025.pdf,71,Market share table
+2011,2011,4,life,oldmutual_life_mw,oldmutual,gross premium,total,gross_premium,793540000.0,data/raw/annual_report_2011.pdf,21,Market share table
+2011,2011,4,life,nico_life_mw,nico,gross premium,total,gross_premium,1641840000.0,data/raw/annual_report_2011.pdf,21,Market share table
+2011,2011,4,life,vanguard_life_mw,vanguard,gross premium,total,gross_premium,299020000.0,data/raw/annual_report_2011.pdf,21,Market share table
+2011,2011,4,life,smile_life_mw,smile,gross premium,total,gross_premium,200790000.0,data/raw/annual_report_2011.pdf,21,Market share table
+2011,2011,4,life,oldmutual_life_mw,oldmutual,total assets,total,total_assets,39226980000.0,data/raw/annual_report_2011.pdf,21,Market share table
+2011,2011,4,life,nico_life_mw,nico,total assets,total,total_assets,28530730000.0,data/raw/annual_report_2011.pdf,21,Market share table
+2011,2011,4,life,vanguard_life_mw,vanguard,total assets,total,total_assets,912630000.0,data/raw/annual_report_2011.pdf,21,Market share table
+2011,2011,4,life,smile_life_mw,smile,total assets,total,total_assets,129270000.0,data/raw/annual_report_2011.pdf,21,Market share table
+2012,2012,4,life,oldmutual_life_mw,oldmutual,gross premium,total,gross_premium,2160400000.0,data/raw/annual_report_2012.pdf,36,Market share table
+2012,2012,4,life,nico_life_mw,nico,gross premium,total,gross_premium,2396800000.0,data/raw/annual_report_2012.pdf,36,Market share table
+2012,2012,4,life,vanguard_life_mw,vanguard,gross premium,total,gross_premium,295200000.0,data/raw/annual_report_2012.pdf,36,Market share table
+2012,2012,4,life,smile_life_mw,smile,gross premium,total,gross_premium,270800000.0,data/raw/annual_report_2012.pdf,36,Market share table
+2012,2012,4,life,oldmutual_life_mw,oldmutual,total assets,total,total_assets,47523200000.0,data/raw/annual_report_2012.pdf,36,Market share table
+2012,2012,4,life,nico_life_mw,nico,total assets,total,total_assets,40137900000.0,data/raw/annual_report_2012.pdf,36,Market share table
+2012,2012,4,life,vanguard_life_mw,vanguard,total assets,total,total_assets,1654100000.0,data/raw/annual_report_2012.pdf,36,Market share table
+2012,2012,4,life,smile_life_mw,smile,total assets,total,total_assets,136300000.0,data/raw/annual_report_2012.pdf,36,Market share table
+2019,2019,4,life,oldmutual_life_mw,oldmutual,gross premium,total,gross_premium,17291200000.0,data/raw/annual_report_2019.pdf,36,Market share table
+2019,2019,4,life,nico_life_mw,nico,gross premium,total,gross_premium,13876800000.0,data/raw/annual_report_2019.pdf,36,Market share table
+2019,2019,4,life,vanguard_life_mw,vanguard,gross premium,total,gross_premium,3350700000.0,data/raw/annual_report_2019.pdf,36,Market share table
+2019,2019,4,life,smile_life_mw,smile,gross premium,total,gross_premium,745500000.0,data/raw/annual_report_2019.pdf,36,Market share table
+2019,2019,4,life,coop_life_mw,coop,gross premium,total,gross_premium,543900000.0,data/raw/annual_report_2019.pdf,36,Market share table
+2019,2019,4,life,oldmutual_life_mw,oldmutual,total assets,total,total_assets,407924000000.0,data/raw/annual_report_2019.pdf,36,Market share table
+2019,2019,4,life,nico_life_mw,nico,total assets,total,total_assets,310519000000.0,data/raw/annual_report_2019.pdf,36,Market share table
+2019,2019,4,life,vanguard_life_mw,vanguard,total assets,total,total_assets,10980700000.0,data/raw/annual_report_2019.pdf,36,Market share table
+2019,2019,4,life,smile_life_mw,smile,total assets,total,total_assets,1464000000.0,data/raw/annual_report_2019.pdf,36,Market share table
+2019,2019,4,life,coop_life_mw,coop,total assets,total,total_assets,1012000000.0,data/raw/annual_report_2019.pdf,36,Market share table
+2020,2020,4,life,oldmutual_life_mw,oldmutual,gross premium,total,gross_premium,21320500000.0,data/raw/annual_report_2020.pdf,40,Market share table
+2020,2020,4,life,nico_life_mw,nico,gross premium,total,gross_premium,18894200000.0,data/raw/annual_report_2020.pdf,40,Market share table
+2020,2020,4,life,vanguard_life_mw,vanguard,gross premium,total,gross_premium,3658700000.0,data/raw/annual_report_2020.pdf,40,Market share table
+2020,2020,4,life,smile_life_mw,smile,gross premium,total,gross_premium,1459700000.0,data/raw/annual_report_2020.pdf,40,Market share table
+2020,2020,4,life,coop_life_mw,coop,gross premium,total,gross_premium,812600000.0,data/raw/annual_report_2020.pdf,40,Market share table
+2020,2020,4,life,oldmutual_life_mw,oldmutual,total assets,total,total_assets,442897000000.0,data/raw/annual_report_2020.pdf,40,Market share table
+2020,2020,4,life,nico_life_mw,nico,total assets,total,total_assets,368260000000.0,data/raw/annual_report_2020.pdf,40,Market share table
+2020,2020,4,life,vanguard_life_mw,vanguard,total assets,total,total_assets,15116600000.0,data/raw/annual_report_2020.pdf,40,Market share table
+2020,2020,4,life,smile_life_mw,smile,total assets,total,total_assets,2499300000.0,data/raw/annual_report_2020.pdf,40,Market share table
+2020,2020,4,life,coop_life_mw,coop,total assets,total,total_assets,1238900000.0,data/raw/annual_report_2020.pdf,40,Market share table
+2021,2021,4,life,oldmutual_life_mw,oldmutual,gross premium,total,gross_premium,28144630000.0,data/raw/annual_report_2021.pdf,78,Market share table
+2021,2021,4,life,nico_life_mw,nico,gross premium,total,gross_premium,19348850000.0,data/raw/annual_report_2021.pdf,78,Market share table
+2021,2021,4,life,vanguard_life_mw,vanguard,gross premium,total,gross_premium,3897490000.0,data/raw/annual_report_2021.pdf,78,Market share table
+2021,2021,4,life,smile_life_mw,smile,gross premium,total,gross_premium,1170150000.0,data/raw/annual_report_2021.pdf,78,Market share table
+2021,2021,4,life,coop_life_mw,coop,gross premium,total,gross_premium,1965150000.0,data/raw/annual_report_2021.pdf,78,Market share table
+2021,2021,4,life,lifeco_life_mw,lifeco,gross premium,total,gross_premium,758010000.0,data/raw/annual_report_2021.pdf,78,Market share table
+2021,2021,4,life,oldmutual_life_mw,oldmutual,total assets,total,total_assets,561939860000.0,data/raw/annual_report_2021.pdf,78,Market share table
+2021,2021,4,life,nico_life_mw,nico,total assets,total,total_assets,432076000000.0,data/raw/annual_report_2021.pdf,78,Market share table
+2021,2021,4,life,vanguard_life_mw,vanguard,total assets,total,total_assets,17189671000.0,data/raw/annual_report_2021.pdf,78,Market share table
+2021,2021,4,life,smile_life_mw,smile,total assets,total,total_assets,1794060000.0,data/raw/annual_report_2021.pdf,78,Market share table
+2021,2021,4,life,coop_life_mw,coop,total assets,total,total_assets,2281250000.0,data/raw/annual_report_2021.pdf,78,Market share table
+2021,2021,4,life,lifeco_life_mw,lifeco,total assets,total,total_assets,1720790000.0,data/raw/annual_report_2021.pdf,78,Market share table
+2022,2022,4,life,oldmutual_life_mw,oldmutual,gross premium,total,gross_premium,29400000000.0,data/raw/annual_report_2022.pdf,43,Market share table
+2022,2022,4,life,nico_life_mw,nico,gross premium,total,gross_premium,30400000000.0,data/raw/annual_report_2022.pdf,43,Market share table
+2022,2022,4,life,vanguard_life_mw,vanguard,gross premium,total,gross_premium,3600000000.0,data/raw/annual_report_2022.pdf,43,Market share table
+2022,2022,4,life,smile_life_mw,smile,gross premium,total,gross_premium,1200000000.0,data/raw/annual_report_2022.pdf,43,Market share table
+2022,2022,4,life,coop_life_mw,coop,gross premium,total,gross_premium,2400000000.0,data/raw/annual_report_2022.pdf,43,Market share table
+2022,2022,4,life,lifeco_life_mw,lifeco,gross premium,total,gross_premium,2000000000.0,data/raw/annual_report_2022.pdf,43,Market share table
+2022,2022,4,life,oldmutual_life_mw,oldmutual,total assets,total,total_assets,762500000000.0,data/raw/annual_report_2022.pdf,43,Market share table
+2022,2022,4,life,nico_life_mw,nico,total assets,total,total_assets,474600000000.0,data/raw/annual_report_2022.pdf,43,Market share table
+2022,2022,4,life,vanguard_life_mw,vanguard,total assets,total,total_assets,21100000000.0,data/raw/annual_report_2022.pdf,43,Market share table
+2022,2022,4,life,smile_life_mw,smile,total assets,total,total_assets,2000000000.0,data/raw/annual_report_2022.pdf,43,Market share table
+2022,2022,4,life,coop_life_mw,coop,total assets,total,total_assets,3300000000.0,data/raw/annual_report_2022.pdf,43,Market share table
+2022,2022,4,life,lifeco_life_mw,lifeco,total assets,total,total_assets,3700000000.0,data/raw/annual_report_2022.pdf,43,Market share table
+2023,2023,4,life,oldmutual_life_mw,oldmutual,gross premium,total,gross_premium,32270000000.0,data/raw/annual_report_2023.pdf,37,Market share table
+2023,2023,4,life,nico_life_mw,nico,gross premium,total,gross_premium,27840000000.0,data/raw/annual_report_2023.pdf,37,Market share table
+2023,2023,4,life,vanguard_life_mw,vanguard,gross premium,total,gross_premium,4550000000.0,data/raw/annual_report_2023.pdf,37,Market share table
+2023,2023,4,life,smile_life_mw,smile,gross premium,total,gross_premium,1610000000.0,data/raw/annual_report_2023.pdf,37,Market share table
+2023,2023,4,life,coop_life_mw,coop,gross premium,total,gross_premium,3150000000.0,data/raw/annual_report_2023.pdf,37,Market share table
+2023,2023,4,life,lifeco_life_mw,lifeco,gross premium,total,gross_premium,2620000000.0,data/raw/annual_report_2023.pdf,37,Market share table
+2023,2023,4,life,oldmutual_life_mw,oldmutual,total assets,total,total_assets,1072910000000.0,data/raw/annual_report_2023.pdf,37,Market share table
+2023,2023,4,life,nico_life_mw,nico,total assets,total,total_assets,673710000000.0,data/raw/annual_report_2023.pdf,37,Market share table
+2023,2023,4,life,vanguard_life_mw,vanguard,total assets,total,total_assets,31560000000.0,data/raw/annual_report_2023.pdf,37,Market share table
+2023,2023,4,life,smile_life_mw,smile,total assets,total,total_assets,1850000000.0,data/raw/annual_report_2023.pdf,37,Market share table
+2023,2023,4,life,coop_life_mw,coop,total assets,total,total_assets,4790000000.0,data/raw/annual_report_2023.pdf,37,Market share table
+2023,2023,4,life,lifeco_life_mw,lifeco,total assets,total,total_assets,6170000000.0,data/raw/annual_report_2023.pdf,37,Market share table
+2025,2024,4,life,oldmutual_life_mw,oldmutual,insurance revenue,total,insurance_revenue,48800000000.0,data/raw/annual_report_2025.pdf,77,Market share table
+2025,2024,4,life,nico_life_mw,nico,insurance revenue,total,insurance_revenue,54700000000.0,data/raw/annual_report_2025.pdf,77,Market share table
+2025,2024,4,life,vanguard_life_mw,vanguard,insurance revenue,total,insurance_revenue,4300000000.0,data/raw/annual_report_2025.pdf,77,Market share table
+2025,2024,4,life,smile_life_mw,smile,insurance revenue,total,insurance_revenue,1700000000.0,data/raw/annual_report_2025.pdf,77,Market share table
+2025,2024,4,life,coop_life_mw,coop,insurance revenue,total,insurance_revenue,4300000000.0,data/raw/annual_report_2025.pdf,77,Market share table
+2025,2024,4,life,lifeco_life_mw,lifeco,insurance revenue,total,insurance_revenue,2800000000.0,data/raw/annual_report_2025.pdf,77,Market share table
+2025,2025,4,life,oldmutual_life_mw,oldmutual,insurance revenue,total,insurance_revenue,374700000000.0,data/raw/annual_report_2025.pdf,77,Market share table
+2025,2025,4,life,nico_life_mw,nico,insurance revenue,total,insurance_revenue,88200000000.0,data/raw/annual_report_2025.pdf,77,Market share table
+2025,2025,4,life,vanguard_life_mw,vanguard,insurance revenue,total,insurance_revenue,8200000000.0,data/raw/annual_report_2025.pdf,77,Market share table
+2025,2025,4,life,smile_life_mw,smile,insurance revenue,total,insurance_revenue,2000000000.0,data/raw/annual_report_2025.pdf,77,Market share table
+2025,2025,4,life,coop_life_mw,coop,insurance revenue,total,insurance_revenue,5900000000.0,data/raw/annual_report_2025.pdf,77,Market share table
+2025,2025,4,life,lifeco_life_mw,lifeco,insurance revenue,total,insurance_revenue,3200000000.0,data/raw/annual_report_2025.pdf,77,Market share table
+2012,2009,4,life,_market,,gross_premium,total,gross_premium,1825900000.0,data/raw/annual_report_2012.pdf,35,Premium distribution / assets for life insurers
+2012,2009,4,life,_market,,ceded_premium,total,ceded_premium,117300000.0,data/raw/annual_report_2012.pdf,35,Premium distribution / assets for life insurers
+2012,2009,4,life,_market,,net_premium,total,net_premium,1708600000.0,data/raw/annual_report_2012.pdf,35,Premium distribution / assets for life insurers (derived)
+2012,2009,4,life,_market,,total_assets,total,total_assets,58444100000.0,data/raw/annual_report_2012.pdf,35,Premium distribution / assets for life insurers
+2012,2010,4,life,_market,,gross_premium,total,gross_premium,2622400000.0,data/raw/annual_report_2012.pdf,35,Premium distribution / assets for life insurers
+2012,2010,4,life,_market,,ceded_premium,total,ceded_premium,223200000.0,data/raw/annual_report_2012.pdf,35,Premium distribution / assets for life insurers
+2012,2010,4,life,_market,,net_premium,total,net_premium,2399200000.0,data/raw/annual_report_2012.pdf,35,Premium distribution / assets for life insurers (derived)
+2012,2010,4,life,_market,,total_assets,total,total_assets,61139200000.0,data/raw/annual_report_2012.pdf,35,Premium distribution / assets for life insurers
+2012,2011,4,life,_market,,gross_premium,total,gross_premium,2935200000.0,data/raw/annual_report_2012.pdf,35,Premium distribution / assets for life insurers
+2012,2011,4,life,_market,,ceded_premium,total,ceded_premium,266600000.0,data/raw/annual_report_2012.pdf,35,Premium distribution / assets for life insurers
+2012,2011,4,life,_market,,net_premium,total,net_premium,2668600000.0,data/raw/annual_report_2012.pdf,35,Premium distribution / assets for life insurers (derived)
+2012,2011,4,life,_market,,total_assets,total,total_assets,68799600000.0,data/raw/annual_report_2012.pdf,35,Premium distribution / assets for life insurers
+2012,2012,4,life,_market,,gross_premium,total,gross_premium,5123200000.0,data/raw/annual_report_2012.pdf,35,Premium distribution / assets for life insurers
+2012,2012,4,life,_market,,ceded_premium,total,ceded_premium,465500000.0,data/raw/annual_report_2012.pdf,35,Premium distribution / assets for life insurers
+2012,2012,4,life,_market,,net_premium,total,net_premium,4657700000.0,data/raw/annual_report_2012.pdf,35,Premium distribution / assets for life insurers (derived)
+2012,2012,4,life,_market,,total_assets,total,total_assets,89451600000.0,data/raw/annual_report_2012.pdf,35,Premium distribution / assets for life insurers
+2016,2013,4,life,_market,,gross_premium,total,gross_premium,7276500000.0,data/raw/annual_report_2016.pdf,95,Premium distribution / assets for life insurers
+2016,2013,4,life,_market,,ceded_premium,total,ceded_premium,698400000.0,data/raw/annual_report_2016.pdf,95,Premium distribution / assets for life insurers
+2016,2013,4,life,_market,,net_premium,total,net_premium,6578100000.0,data/raw/annual_report_2016.pdf,95,Premium distribution / assets for life insurers (derived)
+2016,2013,4,life,_market,,total_assets,total,total_assets,170515900000.0,data/raw/annual_report_2016.pdf,95,Premium distribution / assets for life insurers
+2016,2014,4,life,_market,,gross_premium,total,gross_premium,9380000000.0,data/raw/annual_report_2016.pdf,95,Premium distribution / assets for life insurers
+2016,2014,4,life,_market,,ceded_premium,total,ceded_premium,686000000.0,data/raw/annual_report_2016.pdf,95,Premium distribution / assets for life insurers
+2016,2014,4,life,_market,,net_premium,total,net_premium,8694000000.0,data/raw/annual_report_2016.pdf,95,Premium distribution / assets for life insurers (derived)
+2016,2014,4,life,_market,,total_assets,total,total_assets,223318000000.0,data/raw/annual_report_2016.pdf,95,Premium distribution / assets for life insurers
+2016,2015,4,life,_market,,gross_premium,total,gross_premium,18618800000.0,data/raw/annual_report_2016.pdf,95,Premium distribution / assets for life insurers
+2016,2015,4,life,_market,,ceded_premium,total,ceded_premium,1322700000.0,data/raw/annual_report_2016.pdf,95,Premium distribution / assets for life insurers
+2016,2015,4,life,_market,,net_premium,total,net_premium,17296100000.0,data/raw/annual_report_2016.pdf,95,Premium distribution / assets for life insurers (derived)
+2016,2015,4,life,_market,,total_assets,total,total_assets,276086100000.0,data/raw/annual_report_2016.pdf,95,Premium distribution / assets for life insurers
+2016,2016,4,life,_market,,gross_premium,total,gross_premium,19281500000.0,data/raw/annual_report_2016.pdf,95,Premium distribution / assets for life insurers
+2016,2016,4,life,_market,,ceded_premium,total,ceded_premium,1081000000.0,data/raw/annual_report_2016.pdf,95,Premium distribution / assets for life insurers
+2016,2016,4,life,_market,,net_premium,total,net_premium,18200500000.0,data/raw/annual_report_2016.pdf,95,Premium distribution / assets for life insurers (derived)
+2016,2016,4,life,_market,,total_assets,total,total_assets,332714700000.0,data/raw/annual_report_2016.pdf,95,Premium distribution / assets for life insurers
+2020,2017,4,life,_market,,gross_premium,total,gross_premium,23302200000.0,data/raw/annual_report_2020.pdf,39,Premium distribution / assets for life insurers
+2020,2017,4,life,_market,,ceded_premium,total,ceded_premium,662300000.0,data/raw/annual_report_2020.pdf,39,Premium distribution / assets for life insurers
+2020,2017,4,life,_market,,net_premium,total,net_premium,22639900000.0,data/raw/annual_report_2020.pdf,39,Premium distribution / assets for life insurers (derived)
+2020,2017,4,life,_market,,total_assets,total,total_assets,473234700000.0,data/raw/annual_report_2020.pdf,39,Premium distribution / assets for life insurers
+2020,2018,4,life,_market,,gross_premium,total,gross_premium,29651000000.0,data/raw/annual_report_2020.pdf,39,Premium distribution / assets for life insurers
+2020,2018,4,life,_market,,ceded_premium,total,ceded_premium,903700000.0,data/raw/annual_report_2020.pdf,39,Premium distribution / assets for life insurers
+2020,2018,4,life,_market,,net_premium,total,net_premium,28747300000.0,data/raw/annual_report_2020.pdf,39,Premium distribution / assets for life insurers (derived)
+2020,2018,4,life,_market,,total_assets,total,total_assets,619614200000.0,data/raw/annual_report_2020.pdf,39,Premium distribution / assets for life insurers
+2020,2019,4,life,_market,,gross_premium,total,gross_premium,35808100000.0,data/raw/annual_report_2020.pdf,39,Premium distribution / assets for life insurers
+2020,2019,4,life,_market,,ceded_premium,total,ceded_premium,1269400000.0,data/raw/annual_report_2020.pdf,39,Premium distribution / assets for life insurers
+2020,2019,4,life,_market,,net_premium,total,net_premium,34538700000.0,data/raw/annual_report_2020.pdf,39,Premium distribution / assets for life insurers (derived)
+2020,2019,4,life,_market,,total_assets,total,total_assets,731901000000.0,data/raw/annual_report_2020.pdf,39,Premium distribution / assets for life insurers
+2021,2020,4,life,_market,,gross_premium,total,gross_premium,46168260000.0,data/raw/annual_report_2021.pdf,78,Premium distribution / assets for life insurers
+2021,2020,4,life,_market,,ceded_premium,total,ceded_premium,1246060000.0,data/raw/annual_report_2021.pdf,78,Premium distribution / assets for life insurers
+2021,2020,4,life,_market,,net_premium,total,net_premium,44922200000.0,data/raw/annual_report_2021.pdf,78,Premium distribution / assets for life insurers (derived)
+2021,2020,4,life,_market,,total_assets,total,total_assets,830011800000.0,data/raw/annual_report_2021.pdf,78,Premium distribution / assets for life insurers
+2021,2021,4,life,_market,,gross_premium,total,gross_premium,54982900000.0,data/raw/annual_report_2021.pdf,78,Premium distribution / assets for life insurers
+2021,2021,4,life,_market,,ceded_premium,total,ceded_premium,1387550000.0,data/raw/annual_report_2021.pdf,78,Premium distribution / assets for life insurers
+2021,2021,4,life,_market,,net_premium,total,net_premium,53595350000.0,data/raw/annual_report_2021.pdf,78,Premium distribution / assets for life insurers (derived)
+2021,2021,4,life,_market,,total_assets,total,total_assets,1018500000000.0,data/raw/annual_report_2021.pdf,78,Premium distribution / assets for life insurers
+2022,2022,4,life,_market,,gross_premium,total,gross_premium,69050000000.0,data/raw/annual_report_2022.pdf,43,Premium distribution / assets for life insurers
+2022,2022,4,life,_market,,ceded_premium,total,ceded_premium,1740000000.0,data/raw/annual_report_2022.pdf,43,Premium distribution / assets for life insurers
+2022,2022,4,life,_market,,net_premium,total,net_premium,67310000000.0,data/raw/annual_report_2022.pdf,43,Premium distribution / assets for life insurers (derived)
+2022,2022,4,life,_market,,total_assets,total,total_assets,1267280000000.0,data/raw/annual_report_2022.pdf,43,Premium distribution / assets for life insurers
+2023,2023,4,life,_market,,gross_premium,total,gross_premium,72040000000.0,data/raw/annual_report_2023.pdf,36,Premium distribution / assets for life insurers
+2023,2023,4,life,_market,,ceded_premium,total,ceded_premium,2490000000.0,data/raw/annual_report_2023.pdf,36,Premium distribution / assets for life insurers
+2023,2023,4,life,_market,,net_premium,total,net_premium,69550000000.0,data/raw/annual_report_2023.pdf,36,Premium distribution / assets for life insurers (derived)
+2023,2023,4,life,_market,,total_assets,total,total_assets,1791000000000.0,data/raw/annual_report_2023.pdf,36,Premium distribution / assets for life insurers
+2025,2024,4,life,_market,,gross_premium,total,gross_premium,98700000000.0,data/raw/annual_report_2025.pdf,76,Premium distribution / assets for life insurers
+2025,2024,4,life,_market,,ceded_premium,total,ceded_premium,2887000000.0,data/raw/annual_report_2025.pdf,76,Premium distribution / assets for life insurers
+2025,2024,4,life,_market,,net_premium,total,net_premium,95813000000.0,data/raw/annual_report_2025.pdf,76,Premium distribution / assets for life insurers (derived)
+2025,2024,4,life,_market,,total_assets,total,total_assets,2522200000000.0,data/raw/annual_report_2025.pdf,76,Premium distribution / assets for life insurers
+2025,2025,4,life,_market,,gross_premium,total,gross_premium,131700000000.0,data/raw/annual_report_2025.pdf,76,Premium distribution / assets for life insurers
+2025,2025,4,life,_market,,ceded_premium,total,ceded_premium,3816000000.0,data/raw/annual_report_2025.pdf,76,Premium distribution / assets for life insurers
+2025,2025,4,life,_market,,net_premium,total,net_premium,127884000000.0,data/raw/annual_report_2025.pdf,76,Premium distribution / assets for life insurers (derived)
+2025,2025,4,life,_market,,total_assets,total,total_assets,5378300000000.0,data/raw/annual_report_2025.pdf,76,Premium distribution / assets for life insurers
+2015,2014,4,life,_market,,profit after tax,total,profit_after_tax,7400000000.0,data/raw/annual_report_2015.pdf,18,Text
+2015,2015,4,life,_market,,profit after tax,total,profit_after_tax,8100000000.0,data/raw/annual_report_2015.pdf,18,Text
+2016,2016,4,life,_market,,profit after tax,total,profit_after_tax,9200000000.0,data/raw/annual_report_2016.pdf,36,Text
+2017,2017,4,life,_market,,profit after tax,total,profit_after_tax,11600000000.0,data/raw/annual_report_2017.pdf,37,Text
+2018,2018,4,life,_market,,profit after tax,total,profit_after_tax,9100000000.0,data/raw/annual_report_2018.pdf,19,Text
+2019,2019,4,life,_market,,profit after tax,total,profit_after_tax,8500000000.0,data/raw/annual_report_2019.pdf,21,Text
+2021,2020,4,life,_market,,profit after tax,total,profit_after_tax,18200000000.0,data/raw/annual_report_2021.pdf,43,Text
+2021,2021,4,life,_market,,profit after tax,total,profit_after_tax,20900000000.0,data/raw/annual_report_2021.pdf,43,Text
+2023,2022,4,life,_market,,profit after tax,total,profit_after_tax,31100000000.0,data/raw/annual_report_2023.pdf,19,Text
+2023,2023,4,life,_market,,profit after tax,total,profit_after_tax,55900000000.0,data/raw/annual_report_2023.pdf,19,Text
+2025,2024,4,life,_market,,profit after tax,total,profit_after_tax,80000000000.0,data/raw/annual_report_2025.pdf,40,Text
+2025,2025,4,life,_market,,profit after tax,total,profit_after_tax,255200000000.0,data/raw/annual_report_2025.pdf,40,Text
+2025,2024,4,life,_market,,insurance revenue,total,insurance_revenue,116600000000.0,data/raw/annual_report_2025.pdf,77,Market share table (IFRS 17)
+2025,2025,4,life,_market,,insurance revenue,total,insurance_revenue,482200000000.0,data/raw/annual_report_2025.pdf,77,Market share table (IFRS 17)
+2020,2016,4,life,_market,,Individual life,individual_life,gross_premium,7330000000.0,data/raw/annual_report_2020.pdf,39,Gross premium of life insurers excluding pension business
+2020,2016,4,life,_market,,Group risk,group_life,gross_premium,8710000000.0,data/raw/annual_report_2020.pdf,39,Gross premium of life insurers excluding pension business
+2020,2016,4,life,_market,,Annuity,annuities,gross_premium,3240000000.0,data/raw/annual_report_2020.pdf,39,Gross premium of life insurers excluding pension business
+2020,2017,4,life,_market,,Individual life,individual_life,gross_premium,8470000000.0,data/raw/annual_report_2020.pdf,39,Gross premium of life insurers excluding pension business
+2020,2017,4,life,_market,,Group risk,group_life,gross_premium,7890000000.0,data/raw/annual_report_2020.pdf,39,Gross premium of life insurers excluding pension business
+2020,2017,4,life,_market,,Annuity,annuities,gross_premium,7010000000.0,data/raw/annual_report_2020.pdf,39,Gross premium of life insurers excluding pension business
+2020,2018,4,life,_market,,Individual life,individual_life,gross_premium,10500000000.0,data/raw/annual_report_2020.pdf,39,Gross premium of life insurers excluding pension business
+2020,2018,4,life,_market,,Group risk,group_life,gross_premium,10900000000.0,data/raw/annual_report_2020.pdf,39,Gross premium of life insurers excluding pension business
+2020,2018,4,life,_market,,Annuity,annuities,gross_premium,8300000000.0,data/raw/annual_report_2020.pdf,39,Gross premium of life insurers excluding pension business
+2020,2019,4,life,_market,,Individual life,individual_life,gross_premium,11900000000.0,data/raw/annual_report_2020.pdf,39,Gross premium of life insurers excluding pension business
+2020,2019,4,life,_market,,Group risk,group_life,gross_premium,13100000000.0,data/raw/annual_report_2020.pdf,39,Gross premium of life insurers excluding pension business
+2020,2019,4,life,_market,,Annuity,annuities,gross_premium,10800000000.0,data/raw/annual_report_2020.pdf,39,Gross premium of life insurers excluding pension business
+2020,2020,4,life,_market,,Individual life,individual_life,gross_premium,15000000000.0,data/raw/annual_report_2020.pdf,39,Gross premium of life insurers excluding pension business
+2020,2020,4,life,_market,,Group risk,group_life,gross_premium,16400000000.0,data/raw/annual_report_2020.pdf,39,Gross premium of life insurers excluding pension business
+2020,2020,4,life,_market,,Annuity,annuities,gross_premium,14800000000.0,data/raw/annual_report_2020.pdf,39,Gross premium of life insurers excluding pension business
+2022,2021,4,life,_market,,Individual life,individual_life,gross_premium,19500000000.0,data/raw/annual_report_2022.pdf,43,Gross premium of life insurers excluding pension business
+2022,2021,4,life,_market,,Group risk,group_life,gross_premium,19700000000.0,data/raw/annual_report_2022.pdf,43,Gross premium of life insurers excluding pension business
+2022,2021,4,life,_market,,Annuity,annuities,gross_premium,15800000000.0,data/raw/annual_report_2022.pdf,43,Gross premium of life insurers excluding pension business
+2023,2022,4,life,_market,,Individual life,individual_life,gross_premium,19100000000.0,data/raw/annual_report_2023.pdf,37,Gross premium of life insurers excluding pension business
+2023,2022,4,life,_market,,Group risk,group_life,gross_premium,26600000000.0,data/raw/annual_report_2023.pdf,37,Gross premium of life insurers excluding pension business
+2023,2022,4,life,_market,,Annuity,annuities,gross_premium,23400000000.0,data/raw/annual_report_2023.pdf,37,Gross premium of life insurers excluding pension business
+2023,2023,4,life,_market,,Individual life,individual_life,gross_premium,22210000000.0,data/raw/annual_report_2023.pdf,37,Gross premium of life insurers excluding pension business
+2023,2023,4,life,_market,,Group risk,group_life,gross_premium,29750000000.0,data/raw/annual_report_2023.pdf,37,Gross premium of life insurers excluding pension business
+2023,2023,4,life,_market,,Annuity,annuities,gross_premium,20080000000.0,data/raw/annual_report_2023.pdf,37,Gross premium of life insurers excluding pension business
+2025,2024,4,life,_market,,Individual life,individual_life,gross_premium,31300000000.0,data/raw/annual_report_2025.pdf,76,Gross premium of life insurers excluding pension business
+2025,2024,4,life,_market,,Group risk,group_life,gross_premium,39200000000.0,data/raw/annual_report_2025.pdf,76,Gross premium of life insurers excluding pension business
+2025,2024,4,life,_market,,Annuity,annuities,gross_premium,28200000000.0,data/raw/annual_report_2025.pdf,76,Gross premium of life insurers excluding pension business
+2025,2025,4,life,_market,,Individual life,individual_life,gross_premium,36300000000.0,data/raw/annual_report_2025.pdf,76,Gross premium of life insurers excluding pension business
+2025,2025,4,life,_market,,Group risk,group_life,gross_premium,46500000000.0,data/raw/annual_report_2025.pdf,76,Gross premium of life insurers excluding pension business
+2025,2025,4,life,_market,,Annuity,annuities,gross_premium,45600000000.0,data/raw/annual_report_2025.pdf,76,Gross premium of life insurers excluding pension business
+2025,2025,4,life,_market,,Funeral and sickness,funeral,gross_premium,3600000000.0,data/raw/annual_report_2025.pdf,76,Gross premium of life insurers excluding pension business
+2017,2016,4,life,_market,,Individual life,individual_life,loss_ratio_pct,32.8,data/raw/annual_report_2017.pdf,37,Claims ratio (chart reading)
+2017,2017,4,life,_market,,Group risk,group_life,loss_ratio_pct,29.6,data/raw/annual_report_2017.pdf,37,Claims ratio (text and chart)
+2017,2017,4,life,_market,,Individual life,individual_life,loss_ratio_pct,33.1,data/raw/annual_report_2017.pdf,37,Claims ratio (text and chart)
+2017,2017,4,life,_market,,Net claims ratio,total,loss_ratio_pct,43.0,data/raw/annual_report_2017.pdf,37,Claims ratio (text and chart)
+2022,2018,4,life,_market,,Group risk,group_life,loss_ratio_pct,25.5,data/raw/annual_report_2022.pdf,24,Claims ratio (chart reading)
+2022,2018,4,life,_market,,Individual life,individual_life,loss_ratio_pct,36.0,data/raw/annual_report_2022.pdf,24,Claims ratio (chart reading)
+2022,2018,4,life,_market,,Net claims ratio,total,loss_ratio_pct,45.0,data/raw/annual_report_2022.pdf,24,Claims ratio (chart reading)
+2022,2019,4,life,_market,,Group risk,group_life,loss_ratio_pct,24.0,data/raw/annual_report_2022.pdf,24,Claims ratio (chart reading)
+2022,2019,4,life,_market,,Individual life,individual_life,loss_ratio_pct,48.0,data/raw/annual_report_2022.pdf,24,Claims ratio (chart reading)
+2022,2019,4,life,_market,,Net claims ratio,total,loss_ratio_pct,51.7,data/raw/annual_report_2022.pdf,24,Claims ratio (chart reading)
+2022,2020,4,life,_market,,Group risk,group_life,loss_ratio_pct,25.0,data/raw/annual_report_2022.pdf,24,Claims ratio (chart reading)
+2022,2020,4,life,_market,,Individual life,individual_life,loss_ratio_pct,43.0,data/raw/annual_report_2022.pdf,24,Claims ratio (chart reading)
+2022,2020,4,life,_market,,Net claims ratio,total,loss_ratio_pct,49.8,data/raw/annual_report_2022.pdf,24,Claims ratio (chart reading)
+2022,2021,4,life,_market,,Group risk,group_life,loss_ratio_pct,48.5,data/raw/annual_report_2022.pdf,24,Claims ratio (chart reading)
+2022,2021,4,life,_market,,Individual life,individual_life,loss_ratio_pct,41.5,data/raw/annual_report_2022.pdf,24,Claims ratio (chart reading)
+2022,2021,4,life,_market,,Net claims ratio,total,loss_ratio_pct,59.2,data/raw/annual_report_2022.pdf,24,Claims ratio (chart reading)
+2023,2022,4,life,_market,,Group risk,group_life,loss_ratio_pct,24.0,data/raw/annual_report_2023.pdf,20,Claims ratio (chart reading)
+2023,2022,4,life,_market,,Individual life,individual_life,loss_ratio_pct,34.5,data/raw/annual_report_2023.pdf,20,Claims ratio (chart reading)
+2023,2022,4,life,_market,,Net claims ratio,total,loss_ratio_pct,47.2,data/raw/annual_report_2023.pdf,20,Claims ratio (chart reading)
+2023,2023,4,life,_market,,Group risk,group_life,loss_ratio_pct,26.5,data/raw/annual_report_2023.pdf,20,Claims ratio (chart reading)
+2023,2023,4,life,_market,,Individual life,individual_life,loss_ratio_pct,32.3,data/raw/annual_report_2023.pdf,20,Claims ratio (chart reading)
+2023,2023,4,life,_market,,Net claims ratio,total,loss_ratio_pct,62.7,data/raw/annual_report_2023.pdf,20,Claims ratio (chart reading)
+2025,2021,4,life,_market,,Individual life,individual_life,policies,99887,data/raw/annual_report_2025.pdf,42,Table 5.3: in force
+2025,2021,4,life,_market,,Group life schemes,group_life,policies,2686,data/raw/annual_report_2025.pdf,42,Table 5.3: in force
+2025,2021,4,life,_market,,Annuities,annuities,policies,6811,data/raw/annual_report_2025.pdf,42,Table 5.3: in force
+2025,2022,4,life,_market,,Individual life,individual_life,policies,99866,data/raw/annual_report_2025.pdf,42,Table 5.3: in force
+2025,2022,4,life,_market,,Group life schemes,group_life,policies,3098,data/raw/annual_report_2025.pdf,42,Table 5.3: in force
+2025,2022,4,life,_market,,Annuities,annuities,policies,8156,data/raw/annual_report_2025.pdf,42,Table 5.3: in force
+2025,2023,4,life,_market,,Individual life,individual_life,policies,116036,data/raw/annual_report_2025.pdf,42,Table 5.3: in force
+2025,2023,4,life,_market,,Group life schemes,group_life,policies,3956,data/raw/annual_report_2025.pdf,42,Table 5.3: in force
+2025,2023,4,life,_market,,Annuities,annuities,policies,9677,data/raw/annual_report_2025.pdf,42,Table 5.3: in force
+2025,2024,4,life,_market,,Individual life,individual_life,policies,154483,data/raw/annual_report_2025.pdf,42,Table 5.3: in force
+2025,2024,4,life,_market,,Group life schemes,group_life,policies,4133,data/raw/annual_report_2025.pdf,42,Table 5.3: in force
+2025,2024,4,life,_market,,Annuities,annuities,policies,11359,data/raw/annual_report_2025.pdf,42,Table 5.3: in force
+2025,2025,4,life,_market,,Individual life,individual_life,policies,119448,data/raw/annual_report_2025.pdf,42,Table 5.3: in force
+2025,2025,4,life,_market,,Group life schemes,group_life,policies,3941,data/raw/annual_report_2025.pdf,42,Table 5.3: in force
+2025,2025,4,life,_market,,Annuities,annuities,policies,12112,data/raw/annual_report_2025.pdf,42,Table 5.3: in force

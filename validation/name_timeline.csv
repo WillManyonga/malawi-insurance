@@ -1,0 +1,15 @@
+raw_name,company_id,first_year,last_year,values
+ALLIANCE GENERAL MW,alliance_general_mw,2011,2025,30
+BRITAM GENERAL MW,britam_general_mw,2011,2025,30
+COOP GENERAL MW,coop_general_mw,2016,2025,20
+COOP LIFE MW,coop_life_mw,2019,2025,12
+LIBERTAS GENERAL MW,libertas_general_mw,2011,2025,30
+LIFECO LIFE MW,lifeco_life_mw,2021,2025,8
+NICO GENERAL MW,nico_general_mw,2011,2025,30
+NICO LIFE MW,nico_life_mw,2011,2025,16
+OLDMUTUAL LIFE MW,oldmutual_life_mw,2011,2025,16
+PRIME GENERAL MW,prime_general_mw,2011,2025,30
+REUNION GENERAL MW,reunion_general_mw,2011,2025,30
+SMILE LIFE MW,smile_life_mw,2011,2025,16
+UNITED GENERAL MW,united_general_mw,2011,2025,30
+VANGUARD LIFE MW,vanguard_life_mw,2011,2025,16

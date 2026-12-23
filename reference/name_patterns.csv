@@ -1,0 +1,15 @@
+order,pattern,company_id,valid_from,valid_to,notes
+10,^NICO LIFE MW$,nico_life_mw,,,ids are resolved in tools/build_figures.py
+20,^OLDMUTUAL LIFE MW$,oldmutual_life_mw,,,ids are resolved in tools/build_figures.py
+30,^VANGUARD LIFE MW$,vanguard_life_mw,,,ids are resolved in tools/build_figures.py
+40,^SMILE LIFE MW$,smile_life_mw,,,ids are resolved in tools/build_figures.py
+50,^COOP LIFE MW$,coop_life_mw,,,ids are resolved in tools/build_figures.py
+60,^LIFECO LIFE MW$,lifeco_life_mw,,,ids are resolved in tools/build_figures.py
+70,^NICO GENERAL MW$,nico_general_mw,,,ids are resolved in tools/build_figures.py
+80,^BRITAM GENERAL MW$,britam_general_mw,,,ids are resolved in tools/build_figures.py
+90,^COOP GENERAL MW$,coop_general_mw,,,ids are resolved in tools/build_figures.py
+100,^ALLIANCE GENERAL MW$,alliance_general_mw,,,ids are resolved in tools/build_figures.py
+110,^LIBERTAS GENERAL MW$,libertas_general_mw,,,ids are resolved in tools/build_figures.py
+120,^PRIME GENERAL MW$,prime_general_mw,,,ids are resolved in tools/build_figures.py
+130,^REUNION GENERAL MW$,reunion_general_mw,,,ids are resolved in tools/build_figures.py
+140,^UNITED GENERAL MW$,united_general_mw,,,ids are resolved in tools/build_figures.py

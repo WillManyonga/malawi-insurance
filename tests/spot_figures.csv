@@ -1,0 +1,6 @@
+company_id,year,quarter,line,measure,value
+_market,2022,4,group_life,gross_premium,26600000000
+_market,2017,4,group_life,loss_ratio_pct,29.6
+_market,2019,4,nl_motor,claims,18518100000
+nico_general_mw,2023,4,nl_total,gross_premium,29091900000
+nico_life_mw,2022,4,total,gross_premium,30400000000

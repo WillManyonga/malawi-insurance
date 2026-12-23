@@ -1,0 +1,16 @@
+kind,year,quarter,status,path,bytes,sha256,url
+annual_report,2011,4,ok,annual_report_2011.pdf,1386538,6e27df7713508e851edad23a853d45a0b5b5ba7e760704a02e4ce87f2cb903b4,https://www.rbm.mw/Home/GetContentFile/?ContentID=3728
+annual_report,2012,4,ok,annual_report_2012.pdf,762963,a3da951012b6e585079f1e46086c8c2d1f809f1813e0578ef43c587001421da8,https://www.rbm.mw/Home/GetContentFile/?ContentID=4010
+annual_report,2013,4,ok,annual_report_2013.pdf,546332,86f9f1e369f960fc39de260eefe2a407f0e8600b3a9d97657113c0866c83c9df,https://www.rbm.mw/Home/GetContentFile/?ContentID=4654
+annual_report,2014,4,ok,annual_report_2014.pdf,569066,0ee2410ad4bfde88d7f18b94d2c60b34c5d60256f1b551b76e222302d7fd9ced,https://www.rbm.mw/Home/GetContentFile/?ContentID=5157
+annual_report,2015,4,ok,annual_report_2015.pdf,720246,6f9be2df663ab9cc48304f644e7d9b7378938f38108726e80428cb158396f731,https://www.rbm.mw/Home/GetContentFile/?ContentID=12017
+annual_report,2016,4,ok,annual_report_2016.pdf,2696435,97dd293d6eff84b7ef7298404dd03b9a2191aaeda52f37ff10cdba7344cd115b,https://www.rbm.mw/Home/GetContentFile/?ContentID=18604
+annual_report,2017,4,ok,annual_report_2017.pdf,1315290,ad6219e6cfcf0a2d6d667bb5f9d86b4d78f110ad8d76d24cde00a05cdefaca3e,https://www.rbm.mw/Home/GetContentFile/?ContentID=25131
+annual_report,2018,4,ok,annual_report_2018.pdf,441316,e2ae171761a7bd762c450a9be55d7a6d10e06ed3f897f24c904245ac0edf8a56,https://www.rbm.mw/Home/GetContentFile/?ContentID=32082
+annual_report,2019,4,ok,annual_report_2019.pdf,449657,8518e2a694d91337414ca9b66d74db818c884fe06ebf5e13aed3f2ab9ffc0ae4,https://www.rbm.mw/Home/GetContentFile/?ContentID=38601
+annual_report,2020,4,ok,annual_report_2020.pdf,4858151,fe3fe75320b8641af7f1ca17af8d825a6dcc13d7a43fc695fddf7ef6a1b610f0,https://www.rbm.mw/Home/GetContentFile/?ContentID=50445
+annual_report,2021,4,ok,annual_report_2021.pdf,8827916,721c401787e1819bf38cbac3eb0b059ba7b041ad3258636383bf6aa1c8654b16,https://www.rbm.mw/Home/GetContentFile/?ContentID=55391
+annual_report,2022,4,ok,annual_report_2022.pdf,6523342,52beb35998ce329d9e6b91f7007bf9e63371fe616b72e62fff2cad1d91f3811e,https://www.rbm.mw/Home/GetContentFile/?ContentID=56248
+annual_report,2023,4,ok,annual_report_2023.pdf,6241631,8fdf5092ad72bd94aaade34ba1026680233dfaf36a91b1887dcc9d1b8623d3ac,https://www.rbm.mw/Home/GetContentFile/?ContentID=60997
+annual_report,2025,4,ok,annual_report_2025.pdf,4292808,20912678de00067808c32bdddc8ac4c8ce19cf2b817c614e5e1164c76f8ad02c,https://www.rbm.mw/Home/GetContentFile/?ContentID=63624
+stability_report,2026,2,ok,stability_report_2026_06.pdf,1413819,a8b35dde0010b2e5eef5eec01210a9a8fe089d5cc68ebda3a43c4dc1e316395f,https://www.rbm.mw/Home/GetContentFile/?ContentID=63718

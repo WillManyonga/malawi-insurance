@@ -1,0 +1,164 @@
+company_id,stream_id,display_name,year,line,gross_premium,insurance_revenue,total_assets,net_premium,claims,benefits,risk_loss_ratio,claims_ratio,loss_ratio_basis,benefits_ratio,market_share,rank
+nico_general_mw,nico_general_mw,NICO General (Sanlam 49%),2011,nl_total,3534500000.0,,4597500000.0,,,,,,,,0.3631310744446956,1.0
+united_general_mw,united_general_mw,United General,2011,nl_total,1881400000.0,,1358700000.0,,,,,,,,0.19329319662194094,2.0
+alliance_general_mw,alliance_general_mw,General Alliance,2011,nl_total,1379100000.0,,1929400000.0,,,,,,,,0.14168738570283765,3.0
+prime_general_mw,prime_general_mw,Prime Insurance,2011,nl_total,1147900000.0,,651600000.0,,,,,,,,0.1179341237388785,4.0
+britam_general_mw,britam_general_mw,Britam (formerly REAL),2011,nl_total,1071100000.0,,1110600000.0,,,,,,,,0.11004376682351491,5.0
+libertas_general_mw,libertas_general_mw,"Libertas General (formerly Liberty, Charter)",2011,nl_total,416000000.0,,600040000.0,,,,,,,,0.042739433291552796,6.0
+reunion_general_mw,reunion_general_mw,Reunion Insurance,2011,nl_total,303400000.0,,332300000.0,,,,,,,,0.031171019376579612,7.0
+nico_life_mw,nico_life_mw,NICO Life (Sanlam 49%),2011,total,1641840000.0,,28530730000.0,,,,,,,,0.5593641297496925,1.0
+oldmutual_life_mw,oldmutual_life_mw,Old Mutual Life,2011,total,793540000.0,,39226980000.0,,,,,,,,0.270353878283859,2.0
+vanguard_life_mw,vanguard_life_mw,Vanguard Life,2011,total,299020000.0,,912630000.0,,,,,,,,0.10187415465438353,3.0
+smile_life_mw,smile_life_mw,Smile Life,2011,total,200790000.0,,129270000.0,,,,,,,,0.06840783731206497,4.0
+nico_general_mw,nico_general_mw,NICO General (Sanlam 49%),2012,nl_total,4944900000.0,,5127000000.0,,,,,,,,0.3838314057284794,1.0
+united_general_mw,united_general_mw,United General,2012,nl_total,2603100000.0,,1610700000.0,,,,,,,,0.20205697430722658,2.0
+alliance_general_mw,alliance_general_mw,General Alliance,2012,nl_total,1824300000.0,,2122300000.0,,,,,,,,0.14160521617635644,3.0
+britam_general_mw,britam_general_mw,Britam (formerly REAL),2012,nl_total,1303100000.0,,1411400000.0,,,,,,,,0.10114880074516805,4.0
+prime_general_mw,prime_general_mw,Prime Insurance,2012,nl_total,1161700000.0,,566000000.0,,,,,,,,0.09017309632849492,5.0
+libertas_general_mw,libertas_general_mw,"Libertas General (formerly Liberty, Charter)",2012,nl_total,536800000.0,,770000000.0,,,,,,,,0.04166731351393309,6.0
+reunion_general_mw,reunion_general_mw,Reunion Insurance,2012,nl_total,509100000.0,,440300000.0,,,,,,,,0.039517193200341534,7.0
+nico_life_mw,nico_life_mw,NICO Life (Sanlam 49%),2012,total,2396800000.0,,40137900000.0,,,,,,,,0.4678326046221112,1.0
+oldmutual_life_mw,oldmutual_life_mw,Old Mutual Life,2012,total,2160400000.0,,47523200000.0,,,,,,,,0.4216895690193629,2.0
+vanguard_life_mw,vanguard_life_mw,Vanguard Life,2012,total,295200000.0,,1654100000.0,,,,,,,,0.05762023735165522,3.0
+smile_life_mw,smile_life_mw,Smile Life,2012,total,270800000.0,,136300000.0,,,,,,,,0.05285758900687071,4.0
+nico_general_mw,nico_general_mw,NICO General (Sanlam 49%),2013,nl_total,7693400000.0,,7905400000.0,,,,,,,,0.3794787309604609,1.0
+united_general_mw,united_general_mw,United General,2013,nl_total,3394600000.0,,2649400000.0,,,,,,,,0.16743942861652591,2.0
+alliance_general_mw,alliance_general_mw,General Alliance,2013,nl_total,3070200000.0,,3521000000.0,,,,,,,,0.15143832373135507,3.0
+prime_general_mw,prime_general_mw,Prime Insurance,2013,nl_total,2204600000.0,,1416000000.0,,,,,,,,0.10874240391445032,4.0
+britam_general_mw,britam_general_mw,Britam (formerly REAL),2013,nl_total,2074000000.0,,1552500000.0,,,,,,,,0.10230052876647462,5.0
+libertas_general_mw,libertas_general_mw,"Libertas General (formerly Liberty, Charter)",2013,nl_total,970200000.0,,908600000.0,,,,,,,,0.04785533896298635,6.0
+reunion_general_mw,reunion_general_mw,Reunion Insurance,2013,nl_total,866600000.0,,825000000.0,,,,,,,,0.04274524504774682,7.0
+nico_general_mw,nico_general_mw,NICO General (Sanlam 49%),2014,nl_total,9621100000.0,,10501000000.0,,,,,,,,0.3637590693067061,1.0
+united_general_mw,united_general_mw,United General,2014,nl_total,4307700000.0,,3766600000.0,,,,,,,,0.16286754558756253,2.0
+prime_general_mw,prime_general_mw,Prime Insurance,2014,nl_total,3819500000.0,,2003300000.0,,,,,,,,0.14440945060512456,3.0
+alliance_general_mw,alliance_general_mw,General Alliance,2014,nl_total,3349100000.0,,4391000000.0,,,,,,,,0.12662434638607742,4.0
+britam_general_mw,britam_general_mw,Britam (formerly REAL),2014,nl_total,2771500000.0,,2024800000.0,,,,,,,,0.104786174198744,5.0
+reunion_general_mw,reunion_general_mw,Reunion Insurance,2014,nl_total,1339100000.0,,1169200000.0,,,,,,,,0.050629321980710115,6.0
+libertas_general_mw,libertas_general_mw,"Libertas General (formerly Liberty, Charter)",2014,nl_total,1241100000.0,,1290000000.0,,,,,,,,0.046924091935075296,7.0
+nico_general_mw,nico_general_mw,NICO General (Sanlam 49%),2015,nl_total,10103900000.0,,11349700000.0,,,,,,,,0.33793211858511263,1.0
+united_general_mw,united_general_mw,United General,2015,nl_total,4793800000.0,,4532000000.0,,,,,,,,0.16033204901803394,2.0
+prime_general_mw,prime_general_mw,Prime Insurance,2015,nl_total,4777600000.0,,2565000000.0,,,,,,,,0.15979022850109703,3.0
+alliance_general_mw,alliance_general_mw,General Alliance,2015,nl_total,3695000000.0,,5461100000.0,,,,,,,,0.12358190185690587,4.0
+britam_general_mw,britam_general_mw,Britam (formerly REAL),2015,nl_total,3214700000.0,,2440900000.0,,,,,,,,0.1075179269010542,5.0
+reunion_general_mw,reunion_general_mw,Reunion Insurance,2015,nl_total,1868300000.0,,1853100000.0,,,,,,,,0.062486621715631185,6.0
+libertas_general_mw,libertas_general_mw,"Libertas General (formerly Liberty, Charter)",2015,nl_total,1445900000.0,,1646100000.0,,,,,,,,0.04835915342216514,7.0
+nico_general_mw,nico_general_mw,NICO General (Sanlam 49%),2016,nl_total,12517500000.0,,13010300000.0,,,,,,,,0.35247556535475644,1.0
+united_general_mw,united_general_mw,United General,2016,nl_total,5287400000.0,,5163600000.0,,,,,,,,0.14888590407483435,2.0
+prime_general_mw,prime_general_mw,Prime Insurance,2016,nl_total,4850600000.0,,2670300000.0,,,,,,,,0.13658621748031008,3.0
+britam_general_mw,britam_general_mw,Britam (formerly REAL),2016,nl_total,4514000000.0,,5580300000.0,,,,,,,,0.12710802492601322,4.0
+alliance_general_mw,alliance_general_mw,General Alliance,2016,nl_total,4041800000.0,,6585500000.0,,,,,,,,0.11381152307176788,5.0
+reunion_general_mw,reunion_general_mw,Reunion Insurance,2016,nl_total,2644600000.0,,2569000000.0,,,,,,,,0.07446829479825755,6.0
+libertas_general_mw,libertas_general_mw,"Libertas General (formerly Liberty, Charter)",2016,nl_total,1463300000.0,,2517400000.0,,,,,,,,0.04120451326411944,7.0
+coop_general_mw,coop_general_mw,Co-operative General,2016,nl_total,193900000.0,,276300000.0,,,,,,,,0.005459957029941064,8.0
+nico_general_mw,nico_general_mw,NICO General (Sanlam 49%),2017,nl_total,15017400000.0,,14579900000.0,,,,,,,,0.3602997099349093,1.0
+united_general_mw,united_general_mw,United General,2017,nl_total,6323000000.0,,5618900000.0,,,,,,,,0.1517023629868307,2.0
+prime_general_mw,prime_general_mw,Prime Insurance,2017,nl_total,5295100000.0,,2411500000.0,,,,,,,,0.12704083223969118,3.0
+britam_general_mw,britam_general_mw,Britam (formerly REAL),2017,nl_total,5102100000.0,,6099100000.0,,,,,,,,0.1224103473343522,4.0
+alliance_general_mw,alliance_general_mw,General Alliance,2017,nl_total,4863100000.0,,7341100000.0,,,,,,,,0.11667622353965783,5.0
+reunion_general_mw,reunion_general_mw,Reunion Insurance,2017,nl_total,2395000000.0,,3274200000.0,,,,,,,,0.05746119869578674,6.0
+libertas_general_mw,libertas_general_mw,"Libertas General (formerly Liberty, Charter)",2017,nl_total,1985200000.0,,2906800000.0,,,,,,,,0.047629215720616215,7.0
+coop_general_mw,coop_general_mw,Co-operative General,2017,nl_total,699400000.0,,804500000.0,,,,,,,,0.016780109548155845,8.0
+nico_general_mw,nico_general_mw,NICO General (Sanlam 49%),2018,nl_total,17216600000.0,,16425600000.0,,,,,,,,0.35758777896628,1.0
+britam_general_mw,britam_general_mw,Britam (formerly REAL),2018,nl_total,6602600000.0,,7526600000.0,,,,,,,,0.13713561733459337,2.0
+prime_general_mw,prime_general_mw,Prime Insurance,2018,nl_total,6344400000.0,,2310000000.0,,,,,,,,0.13177281837724444,3.0
+united_general_mw,united_general_mw,United General,2018,nl_total,6115700000.0,,5783500000.0,,,,,,,,0.12702273270123476,4.0
+alliance_general_mw,alliance_general_mw,General Alliance,2018,nl_total,5388700000.0,,8846500000.0,,,,,,,,0.11192298505602692,5.0
+reunion_general_mw,reunion_general_mw,Reunion Insurance,2018,nl_total,3079300000.0,,3660400000.0,,,,,,,,0.0639568816009471,6.0
+libertas_general_mw,libertas_general_mw,"Libertas General (formerly Liberty, Charter)",2018,nl_total,2302200000.0,,2576400000.0,,,,,,,,0.04781655987454955,7.0
+coop_general_mw,coop_general_mw,Co-operative General,2018,nl_total,1097000000.0,,1331900000.0,,,,,,,,0.02278462608912382,8.0
+nico_general_mw,nico_general_mw,NICO General (Sanlam 49%),2019,nl_total,18351700000.0,,18672100000.0,,,,,,,,0.3337461581828432,1.0
+britam_general_mw,britam_general_mw,Britam (formerly REAL),2019,nl_total,7597500000.0,,8284700000.0,,,,,,,,0.1381690217687817,2.0
+prime_general_mw,prime_general_mw,Prime Insurance,2019,nl_total,7484700000.0,,3258200000.0,,,,,,,,0.13611762780293524,3.0
+united_general_mw,united_general_mw,United General,2019,nl_total,6206700000.0,,7116400000.0,,,,,,,,0.11287577063669595,4.0
+alliance_general_mw,alliance_general_mw,General Alliance,2019,nl_total,6015200000.0,,9736100000.0,,,,,,,,0.10939312928510375,5.0
+reunion_general_mw,reunion_general_mw,Reunion Insurance,2019,nl_total,4056500000.0,,4512500000.0,,,,,,,,0.07377198246858348,6.0
+libertas_general_mw,libertas_general_mw,"Libertas General (formerly Liberty, Charter)",2019,nl_total,3868200000.0,,1950800000.0,,,,,,,,0.07034753669049049,7.0
+coop_general_mw,coop_general_mw,Co-operative General,2019,nl_total,1406500000.0,,2273200000.0,,,,,,,,0.02557877316456617,8.0
+oldmutual_life_mw,oldmutual_life_mw,Old Mutual Life,2019,total,17291200000.0,,407924000000.0,,,,,,,,0.4828851572688861,1.0
+nico_life_mw,nico_life_mw,NICO Life (Sanlam 49%),2019,total,13876800000.0,,310519000000.0,,,,,,,,0.3875324298133663,2.0
+vanguard_life_mw,vanguard_life_mw,Vanguard Life,2019,total,3350700000.0,,10980700000.0,,,,,,,,0.09357380034126357,3.0
+smile_life_mw,smile_life_mw,Smile Life,2019,total,745500000.0,,1464000000.0,,,,,,,,0.02081931183168054,4.0
+coop_life_mw,coop_life_mw,Co-operatives Life,2019,total,543900000.0,,1012000000.0,,,,,,,,0.01518930074480355,5.0
+nico_general_mw,nico_general_mw,NICO General (Sanlam 49%),2020,nl_total,19994000000.0,,21589600000.0,,,,,,,,0.33249851162264726,1.0
+britam_general_mw,britam_general_mw,Britam (formerly REAL),2020,nl_total,8456500000.0,,10986100000.0,,,,,,,,0.14063087243857741,2.0
+prime_general_mw,prime_general_mw,Prime Insurance,2020,nl_total,8244200000.0,,3921000000.0,,,,,,,,0.13710034157844497,3.0
+united_general_mw,united_general_mw,United General,2020,nl_total,6780200000.0,,8878600000.0,,,,,,,,0.11275414666919441,4.0
+alliance_general_mw,alliance_general_mw,General Alliance,2020,nl_total,5148000000.0,,11723600000.0,,,,,,,,0.08561080013170892,5.0
+reunion_general_mw,reunion_general_mw,Reunion Insurance,2020,nl_total,4365600000.0,,5205900000.0,,,,,,,,0.0725995549834865,6.0
+libertas_general_mw,libertas_general_mw,"Libertas General (formerly Liberty, Charter)",2020,nl_total,3923000000.0,,3522000000.0,,,,,,,,0.06523915480122264,7.0
+coop_general_mw,coop_general_mw,Co-operative General,2020,nl_total,3221100000.0,,4124400000.0,,,,,,,,0.05356661777471787,8.0
+oldmutual_life_mw,oldmutual_life_mw,Old Mutual Life,2020,total,21320500000.0,,442897000000.0,,,,,,,,0.46202571420522387,1.0
+nico_life_mw,nico_life_mw,NICO Life (Sanlam 49%),2020,total,18894200000.0,,368260000000.0,,,,,,,,0.40944660065834954,2.0
+vanguard_life_mw,vanguard_life_mw,Vanguard Life,2020,total,3658700000.0,,15116600000.0,,,,,,,,0.07928582728184858,3.0
+smile_life_mw,smile_life_mw,Smile Life,2020,total,1459700000.0,,2499300000.0,,,,,,,,0.031632416454837615,4.0
+coop_life_mw,coop_life_mw,Co-operatives Life,2020,total,812600000.0,,1238900000.0,,,,,,,,0.017609441399740387,5.0
+nico_general_mw,nico_general_mw,NICO General (Sanlam 49%),2021,nl_total,22837200000.0,,23815600000.0,,,,,,,,0.3508810745283497,1.0
+prime_general_mw,prime_general_mw,Prime Insurance,2021,nl_total,8540400000.0,,4146000000.0,,,,,,,,0.13121857009186405,2.0
+britam_general_mw,britam_general_mw,Britam (formerly REAL),2021,nl_total,8469300000.0,,11839400000.0,,,,,,,,0.13012615751943987,3.0
+united_general_mw,united_general_mw,United General,2021,nl_total,6440900000.0,,8819500000.0,,,,,,,,0.0989609020777349,4.0
+alliance_general_mw,alliance_general_mw,General Alliance,2021,nl_total,5578100000.0,,13224400000.0,,,,,,,,0.08570445246468865,5.0
+reunion_general_mw,reunion_general_mw,Reunion Insurance,2021,nl_total,4596900000.0,,5978200000.0,,,,,,,,0.07062885167618495,6.0
+libertas_general_mw,libertas_general_mw,"Libertas General (formerly Liberty, Charter)",2021,nl_total,4588800000.0,,4489100000.0,,,,,,,,0.07050439961097206,7.0
+coop_general_mw,coop_general_mw,Co-operative General,2021,nl_total,4033700000.0,,5250500000.0,,,,,,,,0.06197559203076578,8.0
+oldmutual_life_mw,oldmutual_life_mw,Old Mutual Life,2021,total,28144630000.0,,561939860000.0,,,,,,,,0.5090892022108274,1.0
+nico_life_mw,nico_life_mw,NICO Life (Sanlam 49%),2021,total,19348850000.0,,432076000000.0,,,,,,,,0.34998827876568167,2.0
+vanguard_life_mw,vanguard_life_mw,Vanguard Life,2021,total,3897490000.0,,17189671000.0,,,,,,,,0.070499064110087,3.0
+coop_life_mw,coop_life_mw,Co-operatives Life,2021,total,1965150000.0,,2281250000.0,,,,,,,,0.03554627101953756,4.0
+smile_life_mw,smile_life_mw,Smile Life,2021,total,1170150000.0,,1794060000.0,,,,,,,,0.02116605299010858,5.0
+lifeco_life_mw,lifeco_life_mw,LifeCo,2021,total,758010000.0,,1720790000.0,,,,,,,,0.013711130903757814,6.0
+nico_general_mw,nico_general_mw,NICO General (Sanlam 49%),2022,nl_total,23477200000.0,,26280300000.0,,,,,,,,0.33225305191294724,1.0
+britam_general_mw,britam_general_mw,Britam (formerly REAL),2022,nl_total,9010500000.0,,14269800000.0,,,,,,,,0.1275180227736532,2.0
+prime_general_mw,prime_general_mw,Prime Insurance,2022,nl_total,8688000000.0,,4603100000.0,,,,,,,,0.12295395170717487,3.0
+alliance_general_mw,alliance_general_mw,General Alliance,2022,nl_total,7055500000.0,,15440900000.0,,,,,,,,0.09985055320786973,4.0
+united_general_mw,united_general_mw,United General,2022,nl_total,6679700000.0,,10716400000.0,,,,,,,,0.09453217210156721,5.0
+libertas_general_mw,libertas_general_mw,"Libertas General (formerly Liberty, Charter)",2022,nl_total,5571600000.0,,5284100000.0,,,,,,,,0.07885016543873107,6.0
+reunion_general_mw,reunion_general_mw,Reunion Insurance,2022,nl_total,5569000000.0,,6607300000.0,,,,,,,,0.07881336982703233,7.0
+coop_general_mw,coop_general_mw,Co-operative General,2022,nl_total,4609100000.0,,5669400000.0,,,,,,,,0.06522871303102436,8.0
+nico_life_mw,nico_life_mw,NICO Life (Sanlam 49%),2022,total,30400000000.0,,474600000000.0,,,,,,,,0.4405797101449275,1.0
+oldmutual_life_mw,oldmutual_life_mw,Old Mutual Life,2022,total,29400000000.0,,762500000000.0,,,,,,,,0.4260869565217391,2.0
+vanguard_life_mw,vanguard_life_mw,Vanguard Life,2022,total,3600000000.0,,21100000000.0,,,,,,,,0.05217391304347826,3.0
+coop_life_mw,coop_life_mw,Co-operatives Life,2022,total,2400000000.0,,3300000000.0,,,,,,,,0.034782608695652174,4.0
+lifeco_life_mw,lifeco_life_mw,LifeCo,2022,total,2000000000.0,,3700000000.0,,,,,,,,0.028985507246376812,5.0
+smile_life_mw,smile_life_mw,Smile Life,2022,total,1200000000.0,,2000000000.0,,,,,,,,0.017391304347826087,6.0
+nico_general_mw,nico_general_mw,NICO General (Sanlam 49%),2023,nl_total,29091900000.0,,32432700000.0,,,,,,,,0.349051838431589,1.0
+britam_general_mw,britam_general_mw,Britam (formerly REAL),2023,nl_total,10384700000.0,,15283800000.0,,,,,,,,0.12459820866153541,2.0
+prime_general_mw,prime_general_mw,Prime Insurance,2023,nl_total,9972500000.0,,4654100000.0,,,,,,,,0.11965253073051335,3.0
+alliance_general_mw,alliance_general_mw,General Alliance,2023,nl_total,8043100000.0,,19008700000.0,,,,,,,,0.0965031105458603,4.0
+united_general_mw,united_general_mw,United General,2023,nl_total,8035000000.0,,13466900000.0,,,,,,,,0.09640592473498868,5.0
+libertas_general_mw,libertas_general_mw,"Libertas General (formerly Liberty, Charter)",2023,nl_total,6699200000.0,,5611700000.0,,,,,,,,0.08037866471495161,6.0
+reunion_general_mw,reunion_general_mw,Reunion Insurance,2023,nl_total,5616700000.0,,7597600000.0,,,,,,,,0.0673905609780972,7.0
+coop_general_mw,coop_general_mw,Co-operative General,2023,nl_total,5502400000.0,,8300500000.0,,,,,,,,0.06601916120246444,8.0
+oldmutual_life_mw,oldmutual_life_mw,Old Mutual Life,2023,total,32270000000.0,,1072910000000.0,,,,,,,,0.4479455857856746,1.0
+nico_life_mw,nico_life_mw,NICO Life (Sanlam 49%),2023,total,27840000000.0,,673710000000.0,,,,,,,,0.3864519711271516,2.0
+vanguard_life_mw,vanguard_life_mw,Vanguard Life,2023,total,4550000000.0,,31560000000.0,,,,,,,,0.06315935591338145,3.0
+coop_life_mw,coop_life_mw,Co-operatives Life,2023,total,3150000000.0,,4790000000.0,,,,,,,,0.04372570794003332,4.0
+lifeco_life_mw,lifeco_life_mw,LifeCo,2023,total,2620000000.0,,6170000000.0,,,,,,,,0.036368684064408664,5.0
+smile_life_mw,smile_life_mw,Smile Life,2023,total,1610000000.0,,1850000000.0,,,,,,,,0.022348695169350362,6.0
+nico_general_mw,nico_general_mw,NICO General (Sanlam 49%),2024,nl_total,,40900000000.0,69000000000.0,,,,,,,,0.35908691834942935,1.0
+britam_general_mw,britam_general_mw,Britam (formerly REAL),2024,nl_total,,13800000000.0,21600000000.0,,,,,,,,0.12115891132572432,2.0
+prime_general_mw,prime_general_mw,Prime Insurance,2024,nl_total,,11900000000.0,6300000000.0,,,,,,,,0.1044776119402985,3.0
+alliance_general_mw,alliance_general_mw,General Alliance,2024,nl_total,,11400000000.0,30600000000.0,,,,,,,,0.10008779631255488,4.0
+united_general_mw,united_general_mw,United General,2024,nl_total,,10600000000.0,20300000000.0,,,,,,,,0.09306409130816505,5.0
+coop_general_mw,coop_general_mw,Co-operative General,2024,nl_total,,9200000000.0,8900000000.0,,,,,,,,0.08077260755048288,6.0
+libertas_general_mw,libertas_general_mw,"Libertas General (formerly Liberty, Charter)",2024,nl_total,,8200000000.0,7500000000.0,,,,,,,,0.07199297629499561,7.0
+reunion_general_mw,reunion_general_mw,Reunion Insurance,2024,nl_total,,7900000000.0,7500000000.0,,,,,,,,0.06935908691834942,8.0
+nico_life_mw,nico_life_mw,NICO Life (Sanlam 49%),2024,total,,54700000000.0,,,,,,,,,0.4691252144082333,1.0
+oldmutual_life_mw,oldmutual_life_mw,Old Mutual Life,2024,total,,48800000000.0,,,,,,,,,0.41852487135506006,2.0
+coop_life_mw,coop_life_mw,Co-operatives Life,2024,total,,4300000000.0,,,,,,,,,0.03687821612349914,3.0
+vanguard_life_mw,vanguard_life_mw,Vanguard Life,2024,total,,4300000000.0,,,,,,,,,0.03687821612349914,3.0
+lifeco_life_mw,lifeco_life_mw,LifeCo,2024,total,,2800000000.0,,,,,,,,,0.024013722126929673,5.0
+smile_life_mw,smile_life_mw,Smile Life,2024,total,,1700000000.0,,,,,,,,,0.014579759862778732,6.0
+nico_general_mw,nico_general_mw,NICO General (Sanlam 49%),2025,nl_total,,49500000000.0,98300000000.0,,,,,,,,0.3416149068322981,1.0
+britam_general_mw,britam_general_mw,Britam (formerly REAL),2025,nl_total,,18700000000.0,29100000000.0,,,,,,,,0.1290545203588682,2.0
+alliance_general_mw,alliance_general_mw,General Alliance,2025,nl_total,,15300000000.0,63200000000.0,,,,,,,,0.10559006211180125,3.0
+prime_general_mw,prime_general_mw,Prime Insurance,2025,nl_total,,15300000000.0,8000000000.0,,,,,,,,0.10559006211180125,3.0
+united_general_mw,united_general_mw,United General,2025,nl_total,,13800000000.0,32000000000.0,,,,,,,,0.09523809523809523,5.0
+libertas_general_mw,libertas_general_mw,"Libertas General (formerly Liberty, Charter)",2025,nl_total,,11400000000.0,9500000000.0,,,,,,,,0.07867494824016563,6.0
+coop_general_mw,coop_general_mw,Co-operative General,2025,nl_total,,10500000000.0,12500000000.0,,,,,,,,0.07246376811594203,7.0
+reunion_general_mw,reunion_general_mw,Reunion Insurance,2025,nl_total,,10400000000.0,11100000000.0,,,,,,,,0.07177363699102829,8.0
+oldmutual_life_mw,oldmutual_life_mw,Old Mutual Life,2025,total,,374700000000.0,,,,,,,,,0.7770634591455827,1.0
+nico_life_mw,nico_life_mw,NICO Life (Sanlam 49%),2025,total,,88200000000.0,,,,,,,,,0.18291165491497305,2.0
+vanguard_life_mw,vanguard_life_mw,Vanguard Life,2025,total,,8200000000.0,,,,,,,,,0.017005391953546247,3.0
+coop_life_mw,coop_life_mw,Co-operatives Life,2025,total,,5900000000.0,,,,,,,,,0.012235586893405226,4.0
+lifeco_life_mw,lifeco_life_mw,LifeCo,2025,total,,3200000000.0,,,,,,,,,0.006636250518457071,5.0
+smile_life_mw,smile_life_mw,Smile Life,2025,total,,2000000000.0,,,,,,,,,0.00414765657403567,6.0

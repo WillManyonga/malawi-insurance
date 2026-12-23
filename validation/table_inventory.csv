@@ -1,0 +1,79 @@
+source_file,year,quarter,where,title,rows_read,table_key,layout
+data/raw/annual_report_2011.pdf,2011,4,18,Appendix table by class,25,appendix_table_by_class,figures
+data/raw/annual_report_2011.pdf,2011,4,19,Market share table,14,market_share_table,figures
+data/raw/annual_report_2011.pdf,2011,4,21,Market share table,8,market_share_table,figures
+data/raw/annual_report_2012.pdf,2012,4,31,Appendix table by class,30,appendix_table_by_class,figures
+data/raw/annual_report_2012.pdf,2012,4,32,Appendix table by class,60,appendix_table_by_class,figures
+data/raw/annual_report_2012.pdf,2012,4,33,Appendix table by class,15,appendix_table_by_class,figures
+data/raw/annual_report_2012.pdf,2012,4,33,Operating results / assets and liabilities,15,operating_results_assets_and_liabilities,figures
+data/raw/annual_report_2012.pdf,2012,4,33,derived: earned premium - net claims - underwriting result,15,derived_earned_premium_net_claims_underw,figures
+data/raw/annual_report_2012.pdf,2012,4,34,Market share table,14,market_share_table,figures
+data/raw/annual_report_2012.pdf,2012,4,35,Premium distribution / assets for life insurers,12,premium_distribution_assets_for_life_ins,figures
+data/raw/annual_report_2012.pdf,2012,4,35,Premium distribution / assets for life insurers (derived),4,premium_distribution_assets_for_life_ins,figures
+data/raw/annual_report_2012.pdf,2012,4,36,Market share table,8,market_share_table,figures
+data/raw/annual_report_2013.pdf,2013,4,61,Market share table,14,market_share_table,figures
+data/raw/annual_report_2014.pdf,2014,4,66,Market share table,14,market_share_table,figures
+data/raw/annual_report_2015.pdf,2015,4,18,Text,2,text,figures
+data/raw/annual_report_2015.pdf,2015,4,44,Market share table,14,market_share_table,figures
+data/raw/annual_report_2016.pdf,2016,4,36,Text,1,text,figures
+data/raw/annual_report_2016.pdf,2016,4,90,Appendix table by class,60,appendix_table_by_class,figures
+data/raw/annual_report_2016.pdf,2016,4,91,Appendix table by class,60,appendix_table_by_class,figures
+data/raw/annual_report_2016.pdf,2016,4,92,Operating results / assets and liabilities,20,operating_results_assets_and_liabilities,figures
+data/raw/annual_report_2016.pdf,2016,4,92,derived: earned premium - net claims - underwriting result,20,derived_earned_premium_net_claims_underw,figures
+data/raw/annual_report_2016.pdf,2016,4,93,Appendix table by class,20,appendix_table_by_class,figures
+data/raw/annual_report_2016.pdf,2016,4,93,Market share table,16,market_share_table,figures
+data/raw/annual_report_2016.pdf,2016,4,95,Premium distribution / assets for life insurers,12,premium_distribution_assets_for_life_ins,figures
+data/raw/annual_report_2016.pdf,2016,4,95,Premium distribution / assets for life insurers (derived),4,premium_distribution_assets_for_life_ins,figures
+data/raw/annual_report_2017.pdf,2017,4,37,Claims ratio (chart reading),1,claims_ratio_chart_reading,figures
+data/raw/annual_report_2017.pdf,2017,4,37,Claims ratio (text and chart),3,claims_ratio_text_and_chart,figures
+data/raw/annual_report_2017.pdf,2017,4,37,Text,1,text,figures
+data/raw/annual_report_2017.pdf,2017,4,66,Market share table,16,market_share_table,figures
+data/raw/annual_report_2018.pdf,2018,4,19,Text,1,text,figures
+data/raw/annual_report_2018.pdf,2018,4,34,Market share table,16,market_share_table,figures
+data/raw/annual_report_2019.pdf,2019,4,21,Text,1,text,figures
+data/raw/annual_report_2019.pdf,2019,4,35,Market share table,16,market_share_table,figures
+data/raw/annual_report_2019.pdf,2019,4,36,Market share table,10,market_share_table,figures
+data/raw/annual_report_2020.pdf,2020,4,36,Appendix table by class,75,appendix_table_by_class,figures
+data/raw/annual_report_2020.pdf,2020,4,37,Appendix table by class,100,appendix_table_by_class,figures
+data/raw/annual_report_2020.pdf,2020,4,37,Operating results / assets and liabilities,25,operating_results_assets_and_liabilities,figures
+data/raw/annual_report_2020.pdf,2020,4,37,derived: earned premium - net claims - underwriting result,25,derived_earned_premium_net_claims_underw,figures
+data/raw/annual_report_2020.pdf,2020,4,38,Market share table,16,market_share_table,figures
+data/raw/annual_report_2020.pdf,2020,4,39,Gross premium of life insurers excluding pension business,15,gross_premium_of_life_insurers_excluding,figures
+data/raw/annual_report_2020.pdf,2020,4,39,Premium distribution / assets for life insurers,9,premium_distribution_assets_for_life_ins,figures
+data/raw/annual_report_2020.pdf,2020,4,39,Premium distribution / assets for life insurers (derived),3,premium_distribution_assets_for_life_ins,figures
+data/raw/annual_report_2020.pdf,2020,4,40,Market share table,10,market_share_table,figures
+data/raw/annual_report_2021.pdf,2021,4,43,Text,2,text,figures
+data/raw/annual_report_2021.pdf,2021,4,78,Market share table,12,market_share_table,figures
+data/raw/annual_report_2021.pdf,2021,4,78,Premium distribution / assets for life insurers,6,premium_distribution_assets_for_life_ins,figures
+data/raw/annual_report_2021.pdf,2021,4,78,Premium distribution / assets for life insurers (derived),2,premium_distribution_assets_for_life_ins,figures
+data/raw/annual_report_2022.pdf,2022,4,24,Claims ratio (chart reading),12,claims_ratio_chart_reading,figures
+data/raw/annual_report_2022.pdf,2022,4,40,Market share table,32,market_share_table,figures
+data/raw/annual_report_2022.pdf,2022,4,43,Gross premium of life insurers excluding pension business,3,gross_premium_of_life_insurers_excluding,figures
+data/raw/annual_report_2022.pdf,2022,4,43,Market share table,12,market_share_table,figures
+data/raw/annual_report_2022.pdf,2022,4,43,Premium distribution / assets for life insurers,3,premium_distribution_assets_for_life_ins,figures
+data/raw/annual_report_2022.pdf,2022,4,43,Premium distribution / assets for life insurers (derived),1,premium_distribution_assets_for_life_ins,figures
+data/raw/annual_report_2023.pdf,2023,4,19,Text,2,text,figures
+data/raw/annual_report_2023.pdf,2023,4,20,Claims ratio (chart reading),6,claims_ratio_chart_reading,figures
+data/raw/annual_report_2023.pdf,2023,4,34,Appendix table by class,57,appendix_table_by_class,figures
+data/raw/annual_report_2023.pdf,2023,4,34,Appendix table by class (derived: sum of classes),3,appendix_table_by_class_derived_sum_of_c,figures
+data/raw/annual_report_2023.pdf,2023,4,34,Market share table,16,market_share_table,figures
+data/raw/annual_report_2023.pdf,2023,4,35,Appendix table by class,30,appendix_table_by_class,figures
+data/raw/annual_report_2023.pdf,2023,4,35,Operating results / assets and liabilities,15,operating_results_assets_and_liabilities,figures
+data/raw/annual_report_2023.pdf,2023,4,35,derived: earned premium - net claims - underwriting result,15,derived_earned_premium_net_claims_underw,figures
+data/raw/annual_report_2023.pdf,2023,4,36,Premium distribution / assets for life insurers,3,premium_distribution_assets_for_life_ins,figures
+data/raw/annual_report_2023.pdf,2023,4,36,Premium distribution / assets for life insurers (derived),1,premium_distribution_assets_for_life_ins,figures
+data/raw/annual_report_2023.pdf,2023,4,37,Gross premium of life insurers excluding pension business,6,gross_premium_of_life_insurers_excluding,figures
+data/raw/annual_report_2023.pdf,2023,4,37,Market share table,12,market_share_table,figures
+data/raw/annual_report_2025.pdf,2025,4,40,Text,2,text,figures
+data/raw/annual_report_2025.pdf,2025,4,42,Table 5.3: in force,15,table_5_3_in_force,figures
+data/raw/annual_report_2025.pdf,2025,4,71,Market share table,32,market_share_table,figures
+data/raw/annual_report_2025.pdf,2025,4,71,Table 11.13,12,table_11_13,figures
+data/raw/annual_report_2025.pdf,2025,4,72,Appendix table (IFRS 17 basis),19,appendix_table_ifrs_17_basis,figures
+data/raw/annual_report_2025.pdf,2025,4,73,Appendix table (IFRS 17 basis),12,appendix_table_ifrs_17_basis,figures
+data/raw/annual_report_2025.pdf,2025,4,74,Appendix table (IFRS 17 basis),2,appendix_table_ifrs_17_basis,figures
+data/raw/annual_report_2025.pdf,2025,4,76,Gross premium of life insurers excluding pension business,7,gross_premium_of_life_insurers_excluding,figures
+data/raw/annual_report_2025.pdf,2025,4,76,Premium distribution / assets for life insurers,6,premium_distribution_assets_for_life_ins,figures
+data/raw/annual_report_2025.pdf,2025,4,76,Premium distribution / assets for life insurers (derived),2,premium_distribution_assets_for_life_ins,figures
+data/raw/annual_report_2025.pdf,2025,4,77,Market share table,12,market_share_table,figures
+data/raw/annual_report_2025.pdf,2025,4,77,Market share table (IFRS 17),2,market_share_table_ifrs_17,figures
+data/raw/stability_report_2026_06.pdf,2026,2,35,"Text, half-year to June",5,text_half_year_to_june,figures

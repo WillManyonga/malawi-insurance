@@ -1,0 +1,15 @@
+company_id,display_name,stream_id,segment,group,status,notes
+nico_life_mw,NICO Life (Sanlam 49%),nico_life_mw,life,NICO / Sanlam,,Sanlam Emerging Markets has held 49% since 2011
+oldmutual_life_mw,Old Mutual Life,oldmutual_life_mw,life,Old Mutual,,
+vanguard_life_mw,Vanguard Life,vanguard_life_mw,life,Vanguard,,
+smile_life_mw,Smile Life,smile_life_mw,life,Smile,,
+coop_life_mw,Co-operatives Life,coop_life_mw,life,Co-operatives,,First reported 2019
+lifeco_life_mw,LifeCo,lifeco_life_mw,life,LifeCo,,First reported 2021
+nico_general_mw,NICO General (Sanlam 49%),nico_general_mw,non_life,NICO / Sanlam,,Sanlam Emerging Markets has held 49% since 2014
+britam_general_mw,Britam (formerly REAL),britam_general_mw,non_life,Britam,,
+coop_general_mw,Co-operative General,coop_general_mw,non_life,Co-operatives,,First reported 2016
+alliance_general_mw,General Alliance,alliance_general_mw,non_life,General Alliance,,
+libertas_general_mw,"Libertas General (formerly Liberty, Charter)",libertas_general_mw,non_life,Libertas,,
+prime_general_mw,Prime Insurance,prime_general_mw,non_life,Prime,,
+reunion_general_mw,Reunion Insurance,reunion_general_mw,non_life,Reunion,,
+united_general_mw,United General,united_general_mw,non_life,United General,,

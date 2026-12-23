@@ -1,0 +1,5 @@
+effective_date,event_type,from_company_id,to_company_id,stream_id,description,source_url
+2016,rename,britam_general_mw,britam_general_mw,britam_general_mw,REAL Insurance becomes Britam Insurance (the regulator's 2016 table uses the new name),https://mwnation.com/real-shareholders-approve-name-change-to-britam/
+2016-10,rename,libertas_general_mw,libertas_general_mw,libertas_general_mw,Liberty Holdings buys a majority of Charter Insurance; reported as Liberty General,https://www.fanews.co.za/article/company-news-results/1/liberty/1050/liberty-concludes-two-more-short-term-insurance-transactions-in-sub-saharan-africa/21236
+2022,rename,libertas_general_mw,libertas_general_mw,libertas_general_mw,Liberty General is reported as Libertas General,Inferred: the 2021 figure is identical under both names in the 2021 and 2022 reports
+2014,ownership,nico_general_mw,nico_general_mw,nico_general_mw,Sanlam Emerging Markets takes 49% of NICO General,https://www.fanews.co.za/article/company-news-results/1/sanlam/1055/sanlam-emerging-markets-concludes-agreements-with-nico-holdings/16381
