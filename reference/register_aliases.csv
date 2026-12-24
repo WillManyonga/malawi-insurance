@@ -1,0 +1,15 @@
+iso3,segment,pattern,entity
+MWI,,^(real|britam),Britam (formerly REAL)
+MWI,non_life,^(charter|liberty|libertas),"Libertas General (formerly Liberty, Charter)"
+MWI,reinsurers,^(malawi reins|emeritus),Emeritus Reinsurance (formerly Malawi Re)
+MWI,brokers,^(aon|minet),Minet (formerly Aon)
+MWI,brokers,^micro ?(ensure|insurance),Microinsurance Services (formerly MicroEnsure)
+MWI,brokers,^(cover your asset|cya),CYA (Cover Your Asset)
+MWI,brokers,^kingfisher,Kingfisher
+MWI,brokers,^city ?state,City State
+MWI,,^(liberty|libertas),"Libertas General (formerly Liberty, Charter)"
+MWI,adjusters,^harolds,Harolds Group
+MWI,adjusters,^pdca,PDCA
+MWI,adjusters,^associated,Associated
+MWI,adjusters,^internal audit,Internal Audit and Fraud Defence Centre
+MWI,adjusters,ptl|p\.t\.l,PTL
