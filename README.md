@@ -4,6 +4,8 @@ Malawi's life and non-life insurance market, from the annual reports of the Regi
 
 **Explorer:** https://claude.ai/artifact/1aUK7T6vtHZJc8utZ8r4rY
 
+**Country profile:** [COUNTRY_PROFILE.md](COUNTRY_PROFILE.md) has the main indicators, premium by class and every insurer's premium for the latest two years, in local currency and US dollars. The explorer's Country profile page shows the same for every year, and `data/processed/country_profile.csv` holds the table. Rebuild with `python tools/country_profile.py`.
+
 ## What is here
 
 Each annual report has appendix tables with five years of general insurance by class (premium, reinsurance, earned premium, claims, underwriting result), life premium by product, and premium and assets for every insurer. Claims ratios for group risk and individual life come from the reports' text and charts.
